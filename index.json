@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-11-30T02:13:55.022Z",
-  "total_datasets": 6081,
-  "total_records": 2726056,
+  "generated": "2026-11-30T02:14:06.493Z",
+  "total_datasets": 6082,
+  "total_records": 2726113,
   "categories": [
     {
       "id": "agriculture",
@@ -106,7 +106,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 18
+      "dataset_count": 19
     }
   ],
   "datasets": [
@@ -169055,6 +169055,31 @@
         "xlsx": {
           "name": "en-british-standard-whitworth-sizes_EN.xlsx",
           "size": 9348
+        }
+      }
+    },
+    {
+      "id": "en-british-standard-wire-gauge",
+      "name": "British Standard Wire Gauge (SWG) Sizes",
+      "category": "units",
+      "record_count": 57,
+      "columns": [
+        "swg",
+        "diameter_in",
+        "diameter_mm",
+        "step_per_gauge"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Standard_wire_gauge",
+      "updated": "2026-11",
+      "size": 9002,
+      "files": {
+        "csv": {
+          "name": "en-british-standard-wire-gauge_EN.csv",
+          "size": 2208
+        },
+        "xlsx": {
+          "name": "en-british-standard-wire-gauge_EN.xlsx",
+          "size": 8322
         }
       }
     },
