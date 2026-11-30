@@ -1,12 +1,12 @@
 {
   "lang": "en",
-  "generated": "2026-11-27T02:13:10.879Z",
-  "total_datasets": 6080,
-  "total_records": 2725766,
+  "generated": "2026-11-30T02:13:55.022Z",
+  "total_datasets": 6081,
+  "total_records": 2726056,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 18
+      "dataset_count": 19
     },
     {
       "id": "business",
@@ -184,6 +184,33 @@
         "xlsx": {
           "name": "en-canada-farms-by-province_EN.xlsx",
           "size": 7014
+        }
+      }
+    },
+    {
+      "id": "en-canada-field-crops-by-province-2025",
+      "name": "Principal Field Crops in Canada by Province (2025)",
+      "category": "agriculture",
+      "record_count": 290,
+      "columns": [
+        "province",
+        "crop",
+        "seeded_area_ha",
+        "harvested_area_ha",
+        "yield_kg_per_ha",
+        "production_tonnes"
+      ],
+      "source": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210035901",
+      "updated": "2026-11",
+      "size": 63175,
+      "files": {
+        "csv": {
+          "name": "en-canada-field-crops-by-province-2025_EN.csv",
+          "size": 18802
+        },
+        "xlsx": {
+          "name": "en-canada-field-crops-by-province-2025_EN.xlsx",
+          "size": 16492
         }
       }
     },
