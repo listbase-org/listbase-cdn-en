@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-11-30T02:14:06.493Z",
-  "total_datasets": 6082,
-  "total_records": 2726113,
+  "generated": "2026-11-30T02:14:18.108Z",
+  "total_datasets": 6083,
+  "total_records": 2726153,
   "categories": [
     {
       "id": "agriculture",
@@ -106,7 +106,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 19
+      "dataset_count": 20
     }
   ],
   "datasets": [
@@ -169272,6 +169272,33 @@
         "xlsx": {
           "name": "en-scottish-units-of-measurement_EN.xlsx",
           "size": 7506
+        }
+      }
+    },
+    {
+      "id": "en-traditional-british-american-paper-sizes",
+      "name": "Traditional British and American Paper Sizes",
+      "category": "units",
+      "record_count": 40,
+      "columns": [
+        "name",
+        "variant",
+        "width_in",
+        "height_in",
+        "width_mm",
+        "height_mm"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Paper_size",
+      "updated": "2026-11",
+      "size": 8112,
+      "files": {
+        "csv": {
+          "name": "en-traditional-british-american-paper-sizes_EN.csv",
+          "size": 1744
+        },
+        "xlsx": {
+          "name": "en-traditional-british-american-paper-sizes_EN.xlsx",
+          "size": 8208
         }
       }
     },
