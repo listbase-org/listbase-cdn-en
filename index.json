@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-01T02:12:17.867Z",
-  "total_datasets": 6084,
-  "total_records": 2726319,
+  "generated": "2026-12-01T02:12:29.881Z",
+  "total_datasets": 6085,
+  "total_records": 2726363,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 19
+      "dataset_count": 20
     },
     {
       "id": "entertainment",
@@ -8736,6 +8736,33 @@
         "xlsx": {
           "name": "en-uk-universities-by-enrolment_EN.xlsx",
           "size": 13950
+        }
+      }
+    },
+    {
+      "id": "en-universities-in-australia",
+      "name": "Universities in Australia",
+      "category": "education",
+      "record_count": 44,
+      "columns": [
+        "university",
+        "type",
+        "campuses",
+        "state_territory",
+        "established",
+        "university_status_year"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_universities_in_Australia",
+      "updated": "2026-12",
+      "size": 12437,
+      "files": {
+        "csv": {
+          "name": "en-universities-in-australia_EN.csv",
+          "size": 4337
+        },
+        "xlsx": {
+          "name": "en-universities-in-australia_EN.xlsx",
+          "size": 9202
         }
       }
     },
