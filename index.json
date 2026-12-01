@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-01T02:12:29.881Z",
-  "total_datasets": 6085,
-  "total_records": 2726363,
+  "generated": "2026-12-01T02:12:41.102Z",
+  "total_datasets": 6086,
+  "total_records": 2726734,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 19
+      "dataset_count": 20
     },
     {
       "id": "politics",
@@ -111516,6 +111516,31 @@
         "xlsx": {
           "name": "en-uk-christmas-number-one-singles_EN.xlsx",
           "size": 9819
+        }
+      }
+    },
+    {
+      "id": "en-us-grammy-album-of-the-year",
+      "name": "Grammy Award for Album of the Year – Winners and Nominees",
+      "category": "music",
+      "record_count": 371,
+      "columns": [
+        "year",
+        "album",
+        "artist",
+        "result"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Grammy_Award_for_Album_of_the_Year",
+      "updated": "2026-12",
+      "size": 49457,
+      "files": {
+        "csv": {
+          "name": "en-us-grammy-album-of-the-year_EN.csv",
+          "size": 19768
+        },
+        "xlsx": {
+          "name": "en-us-grammy-album-of-the-year_EN.xlsx",
+          "size": 19949
         }
       }
     },
