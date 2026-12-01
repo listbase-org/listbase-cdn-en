@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-11-30T02:14:18.108Z",
-  "total_datasets": 6083,
-  "total_records": 2726153,
+  "generated": "2026-12-01T02:12:17.867Z",
+  "total_datasets": 6084,
+  "total_records": 2726319,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 49
+      "dataset_count": 50
     },
     {
       "id": "geography",
@@ -33816,6 +33816,33 @@
         "xlsx": {
           "name": "dietary-nutrients-reference_EN.xlsx",
           "size": 8309
+        }
+      }
+    },
+    {
+      "id": "en-scotch-whisky-distilleries",
+      "name": "Operating Scotch Whisky Distilleries",
+      "category": "food",
+      "record_count": 166,
+      "columns": [
+        "distillery",
+        "type",
+        "location",
+        "region",
+        "founded",
+        "owner"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_whisky_distilleries_in_Scotland",
+      "updated": "2026-12",
+      "size": 32415,
+      "files": {
+        "csv": {
+          "name": "en-scotch-whisky-distilleries_EN.csv",
+          "size": 11308
+        },
+        "xlsx": {
+          "name": "en-scotch-whisky-distilleries_EN.xlsx",
+          "size": 14082
         }
       }
     },
