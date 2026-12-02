@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-02T02:20:44.323Z",
-  "total_datasets": 6088,
-  "total_records": 2726954,
+  "generated": "2026-12-02T02:20:55.374Z",
+  "total_datasets": 6089,
+  "total_records": 2727015,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 19
+      "dataset_count": 20
     },
     {
       "id": "transport",
@@ -156974,6 +156974,37 @@
         "xlsx": {
           "name": "en-uk-amusement-theme-parks_EN.xlsx",
           "size": 7640
+        }
+      }
+    },
+    {
+      "id": "en-uk-seaside-piers",
+      "name": "Seaside Piers in the United Kingdom",
+      "category": "tourism",
+      "record_count": 61,
+      "columns": [
+        "name",
+        "place",
+        "country",
+        "county",
+        "opened",
+        "length_ft",
+        "length_m",
+        "pier_of_the_year",
+        "listed_grade",
+        "notes"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_piers_in_the_United_Kingdom",
+      "updated": "2026-12",
+      "size": 22021,
+      "files": {
+        "csv": {
+          "name": "en-uk-seaside-piers_EN.csv",
+          "size": 7837
+        },
+        "xlsx": {
+          "name": "en-uk-seaside-piers_EN.xlsx",
+          "size": 12001
         }
       }
     },
