@@ -1,12 +1,12 @@
 {
   "lang": "en",
-  "generated": "2026-12-02T02:20:32.497Z",
-  "total_datasets": 6087,
-  "total_records": 2726855,
+  "generated": "2026-12-02T02:20:44.323Z",
+  "total_datasets": 6088,
+  "total_records": 2726954,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 20
+      "dataset_count": 21
     },
     {
       "id": "business",
@@ -241,6 +241,36 @@
         "xlsx": {
           "name": "en-canada-field-crops-by-province-2025_EN.xlsx",
           "size": 16492
+        }
+      }
+    },
+    {
+      "id": "en-canada-hog-inventory-by-province",
+      "name": "Hog Inventory in Canada by Province (July 1, 2016–2026)",
+      "category": "agriculture",
+      "record_count": 99,
+      "columns": [
+        "province",
+        "year",
+        "total_hogs_head",
+        "sows_and_gilts_head",
+        "boars_head",
+        "under_23kg_head",
+        "kg_23_53_head",
+        "kg_54_80_head",
+        "over_81kg_head"
+      ],
+      "source": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210016001",
+      "updated": "2026-12",
+      "size": 30963,
+      "files": {
+        "csv": {
+          "name": "en-canada-hog-inventory-by-province_EN.csv",
+          "size": 8049
+        },
+        "xlsx": {
+          "name": "en-canada-hog-inventory-by-province_EN.xlsx",
+          "size": 11573
         }
       }
     },
