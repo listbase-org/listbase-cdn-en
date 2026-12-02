@@ -1,12 +1,12 @@
 {
   "lang": "en",
-  "generated": "2026-12-01T02:12:41.102Z",
-  "total_datasets": 6086,
-  "total_records": 2726734,
+  "generated": "2026-12-02T02:20:32.497Z",
+  "total_datasets": 6087,
+  "total_records": 2726855,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 19
+      "dataset_count": 20
     },
     {
       "id": "business",
@@ -161,6 +161,36 @@
         "xlsx": {
           "name": "en-australia-largest-pastoral-stations_EN.xlsx",
           "size": 11926
+        }
+      }
+    },
+    {
+      "id": "en-canada-cattle-inventory-by-province",
+      "name": "Cattle Inventory in Canada by Province (July 1, 2016–2026)",
+      "category": "agriculture",
+      "record_count": 121,
+      "columns": [
+        "province",
+        "year",
+        "total_cattle_head",
+        "dairy_cows_head",
+        "beef_cows_head",
+        "bulls_head",
+        "heifers_head",
+        "steers_head",
+        "calves_head"
+      ],
+      "source": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210013001",
+      "updated": "2026-12",
+      "size": 36114,
+      "files": {
+        "csv": {
+          "name": "en-canada-cattle-inventory-by-province_EN.csv",
+          "size": 9888
+        },
+        "xlsx": {
+          "name": "en-canada-cattle-inventory-by-province_EN.xlsx",
+          "size": 12659
         }
       }
     },
