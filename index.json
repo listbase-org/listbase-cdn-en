@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-02T02:20:55.374Z",
-  "total_datasets": 6089,
-  "total_records": 2727015,
+  "generated": "2026-12-03T02:17:32.881Z",
+  "total_datasets": 6090,
+  "total_records": 2727118,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 20
+      "dataset_count": 21
     },
     {
       "id": "language",
@@ -108947,6 +108947,35 @@
         "xlsx": {
           "name": "en-american-revolutionary-war-battles_EN.xlsx",
           "size": 18026
+        }
+      }
+    },
+    {
+      "id": "en-australian-victoria-cross-recipients",
+      "name": "Australian Victoria Cross Recipients",
+      "category": "history",
+      "record_count": 103,
+      "columns": [
+        "name",
+        "date_of_action",
+        "conflict",
+        "unit",
+        "place_of_action",
+        "medal_location",
+        "award",
+        "posthumous"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_Australian_Victoria_Cross_recipients",
+      "updated": "2026-12",
+      "size": 32531,
+      "files": {
+        "csv": {
+          "name": "en-australian-victoria-cross-recipients_EN.csv",
+          "size": 12468
+        },
+        "xlsx": {
+          "name": "en-australian-victoria-cross-recipients_EN.xlsx",
+          "size": 12769
         }
       }
     },
