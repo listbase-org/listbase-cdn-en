@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-03T02:17:32.881Z",
-  "total_datasets": 6090,
-  "total_records": 2727118,
+  "generated": "2026-12-03T02:17:44.921Z",
+  "total_datasets": 6091,
+  "total_records": 2727149,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 20
+      "dataset_count": 21
     },
     {
       "id": "entertainment",
@@ -8619,6 +8619,39 @@
         "xlsx": {
           "name": "atus-time-use-activities_EN.xlsx",
           "size": 38745
+        }
+      }
+    },
+    {
+      "id": "en-cambridge-colleges",
+      "name": "Colleges of the University of Cambridge",
+      "category": "education",
+      "record_count": 31,
+      "columns": [
+        "college",
+        "founded",
+        "sister_college_oxford",
+        "head_of_house",
+        "undergraduates",
+        "postgraduates",
+        "total_students",
+        "endowment",
+        "net_assets",
+        "assets_per_student",
+        "abbreviation",
+        "scarf_colours"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Colleges_of_the_University_of_Cambridge",
+      "updated": "2026-12",
+      "size": 18390,
+      "files": {
+        "csv": {
+          "name": "en-cambridge-colleges_EN.csv",
+          "size": 6976
+        },
+        "xlsx": {
+          "name": "en-cambridge-colleges_EN.xlsx",
+          "size": 11011
         }
       }
     },
