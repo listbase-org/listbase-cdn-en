@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-04T02:12:24.146Z",
-  "total_datasets": 6093,
-  "total_records": 2727276,
+  "generated": "2026-12-04T02:12:35.703Z",
+  "total_datasets": 6094,
+  "total_records": 2727296,
   "categories": [
     {
       "id": "agriculture",
@@ -106,7 +106,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 20
+      "dataset_count": 21
     }
   ],
   "datasets": [
@@ -169673,6 +169673,31 @@
         "xlsx": {
           "name": "en-us-customary-units_EN.xlsx",
           "size": 10456
+        }
+      }
+    },
+    {
+      "id": "en-us-dimensional-lumber-sizes",
+      "name": "US Dimensional Lumber Sizes (Nominal vs Actual)",
+      "category": "units",
+      "record_count": 20,
+      "columns": [
+        "nominal_in",
+        "actual_in",
+        "actual_mm",
+        "thickness_nominal_in"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Lumber",
+      "updated": "2026-12",
+      "size": 4550,
+      "files": {
+        "csv": {
+          "name": "en-us-dimensional-lumber-sizes_EN.csv",
+          "size": 887
+        },
+        "xlsx": {
+          "name": "en-us-dimensional-lumber-sizes_EN.xlsx",
+          "size": 7359
         }
       }
     },
