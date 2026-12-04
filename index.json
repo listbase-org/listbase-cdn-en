@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-03T02:17:56.429Z",
-  "total_datasets": 6092,
-  "total_records": 2727200,
+  "generated": "2026-12-04T02:12:24.146Z",
+  "total_datasets": 6093,
+  "total_records": 2727276,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 20
+      "dataset_count": 21
     },
     {
       "id": "tourism",
@@ -156536,6 +156536,33 @@
         "xlsx": {
           "name": "en-new-zealand-public-holidays_EN.xlsx",
           "size": 7133
+        }
+      }
+    },
+    {
+      "id": "en-philippines-public-holidays",
+      "name": "Public Holidays and Observances in the Philippines",
+      "category": "time",
+      "record_count": 76,
+      "columns": [
+        "date",
+        "english_name",
+        "filipino_name",
+        "type",
+        "law_or_proclamation",
+        "description"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Public_holidays_in_the_Philippines",
+      "updated": "2026-12",
+      "size": 33764,
+      "files": {
+        "csv": {
+          "name": "en-philippines-public-holidays_EN.csv",
+          "size": 21120
+        },
+        "xlsx": {
+          "name": "en-philippines-public-holidays_EN.xlsx",
+          "size": 15379
         }
       }
     },
