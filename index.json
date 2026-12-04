@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-04T02:12:35.703Z",
-  "total_datasets": 6094,
-  "total_records": 2727296,
+  "generated": "2026-12-04T02:12:45.902Z",
+  "total_datasets": 6095,
+  "total_records": 2727352,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 20
+      "dataset_count": 21
     },
     {
       "id": "math",
@@ -110932,6 +110932,34 @@
         "xlsx": {
           "name": "en-us-district-courts_EN.xlsx",
           "size": 12596
+        }
+      }
+    },
+    {
+      "id": "en-us-state-supreme-courts",
+      "name": "U.S. State Supreme Courts",
+      "category": "law",
+      "record_count": 56,
+      "columns": [
+        "court",
+        "jurisdiction_type",
+        "mode_of_selection",
+        "term_years",
+        "retirement_age",
+        "members",
+        "partisan_breakdown"
+      ],
+      "source": "https://en.wikipedia.org/wiki/State_supreme_court",
+      "updated": "2026-12",
+      "size": 17819,
+      "files": {
+        "csv": {
+          "name": "en-us-state-supreme-courts_EN.csv",
+          "size": 6110
+        },
+        "xlsx": {
+          "name": "en-us-state-supreme-courts_EN.xlsx",
+          "size": 9601
         }
       }
     },
