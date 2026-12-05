@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-05T02:14:28.626Z",
-  "total_datasets": 6096,
-  "total_records": 2727389,
+  "generated": "2026-12-05T02:14:40.694Z",
+  "total_datasets": 6097,
+  "total_records": 2727402,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 21
+      "dataset_count": 22
     },
     {
       "id": "sports",
@@ -144815,6 +144815,41 @@
         "xlsx": {
           "name": "en-canada-cities-crime-severity-index_EN.xlsx",
           "size": 8833
+        }
+      }
+    },
+    {
+      "id": "en-canada-provinces-homicide-rate",
+      "name": "Homicide Rate by Canadian Province and Territory (1990–2023)",
+      "category": "society",
+      "record_count": 13,
+      "columns": [
+        "province_territory",
+        "rate_1990",
+        "rate_2000",
+        "rate_2010",
+        "rate_2015",
+        "rate_2016",
+        "rate_2017",
+        "rate_2018",
+        "rate_2019",
+        "rate_2020",
+        "rate_2021",
+        "rate_2022",
+        "rate_2023",
+        "average_2015_2023"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_Canadian_provinces_and_territories_by_homicide_rate",
+      "updated": "2026-12",
+      "size": 7838,
+      "files": {
+        "csv": {
+          "name": "en-canada-provinces-homicide-rate_EN.csv",
+          "size": 1535
+        },
+        "xlsx": {
+          "name": "en-canada-provinces-homicide-rate_EN.xlsx",
+          "size": 7904
         }
       }
     },
