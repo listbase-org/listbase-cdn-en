@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-05T02:14:40.694Z",
-  "total_datasets": 6097,
-  "total_records": 2727402,
+  "generated": "2026-12-05T02:14:51.693Z",
+  "total_datasets": 6098,
+  "total_records": 2727484,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 21
+      "dataset_count": 22
     },
     {
       "id": "entertainment",
@@ -8856,6 +8856,37 @@
         "xlsx": {
           "name": "en-universities-in-australia_EN.xlsx",
           "size": 9202
+        }
+      }
+    },
+    {
+      "id": "en-universities-in-canada",
+      "name": "Public Universities in Canada",
+      "category": "education",
+      "record_count": 82,
+      "columns": [
+        "name",
+        "province_territory",
+        "cities",
+        "language",
+        "established",
+        "undergrad_full_time",
+        "undergrad_part_time",
+        "graduate_full_time",
+        "graduate_part_time",
+        "total_full_time_students"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_universities_in_Canada",
+      "updated": "2026-12",
+      "size": 32317,
+      "files": {
+        "csv": {
+          "name": "en-universities-in-canada_EN.csv",
+          "size": 9155
+        },
+        "xlsx": {
+          "name": "en-universities-in-canada_EN.xlsx",
+          "size": 12456
         }
       }
     },
