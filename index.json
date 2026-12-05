@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-04T02:12:45.902Z",
-  "total_datasets": 6095,
-  "total_records": 2727352,
+  "generated": "2026-12-05T02:14:28.626Z",
+  "total_datasets": 6096,
+  "total_records": 2727389,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 20
+      "dataset_count": 21
     },
     {
       "id": "sports",
@@ -144787,6 +144787,34 @@
         "xlsx": {
           "name": "en-australia-states-hdi_EN.xlsx",
           "size": 6910
+        }
+      }
+    },
+    {
+      "id": "en-canada-cities-crime-severity-index",
+      "name": "Canadian Cities by Crime Severity Index (2023–2024)",
+      "category": "society",
+      "record_count": 37,
+      "columns": [
+        "city",
+        "province",
+        "population_2021",
+        "csi_2024",
+        "violent_csi_2024",
+        "csi_2023",
+        "violent_csi_2023"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_Canada_cities_by_crime_severity_index",
+      "updated": "2026-12",
+      "size": 10281,
+      "files": {
+        "csv": {
+          "name": "en-canada-cities-crime-severity-index_EN.csv",
+          "size": 2620
+        },
+        "xlsx": {
+          "name": "en-canada-cities-crime-severity-index_EN.xlsx",
+          "size": 8833
         }
       }
     },
