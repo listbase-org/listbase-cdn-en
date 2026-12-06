@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-06T02:20:03.667Z",
-  "total_datasets": 6100,
-  "total_records": 2728023,
+  "generated": "2026-12-06T02:20:14.200Z",
+  "total_datasets": 6101,
+  "total_records": 2728092,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 21
+      "dataset_count": 22
     },
     {
       "id": "politics",
@@ -111779,6 +111779,33 @@
         "xlsx": {
           "name": "en-uk-christmas-number-one-singles_EN.xlsx",
           "size": 9819
+        }
+      }
+    },
+    {
+      "id": "en-uk-eurovision-entries",
+      "name": "United Kingdom Entries in the Eurovision Song Contest",
+      "category": "music",
+      "record_count": 69,
+      "columns": [
+        "year",
+        "artist",
+        "song",
+        "language",
+        "final_place",
+        "final_points"
+      ],
+      "source": "https://en.wikipedia.org/wiki/United_Kingdom_in_the_Eurovision_Song_Contest",
+      "updated": "2026-12",
+      "size": 14297,
+      "files": {
+        "csv": {
+          "name": "en-uk-eurovision-entries_EN.csv",
+          "size": 4289
+        },
+        "xlsx": {
+          "name": "en-uk-eurovision-entries_EN.xlsx",
+          "size": 10208
         }
       }
     },
