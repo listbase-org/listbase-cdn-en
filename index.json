@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-05T02:14:51.693Z",
-  "total_datasets": 6098,
-  "total_records": 2727484,
+  "generated": "2026-12-06T02:19:52.592Z",
+  "total_datasets": 6099,
+  "total_records": 2727899,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 21
+      "dataset_count": 22
     },
     {
       "id": "language",
@@ -109040,6 +109040,34 @@
         "xlsx": {
           "name": "en-australian-victoria-cross-recipients_EN.xlsx",
           "size": 12769
+        }
+      }
+    },
+    {
+      "id": "en-castles-in-england",
+      "name": "Castles in England by County",
+      "category": "history",
+      "record_count": 415,
+      "columns": [
+        "name",
+        "county",
+        "type",
+        "date",
+        "condition",
+        "ownership_access",
+        "notes"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_castles_in_England",
+      "updated": "2026-12",
+      "size": 114262,
+      "files": {
+        "csv": {
+          "name": "en-castles-in-england_EN.csv",
+          "size": 55569
+        },
+        "xlsx": {
+          "name": "en-castles-in-england_EN.xlsx",
+          "size": 30789
         }
       }
     },
