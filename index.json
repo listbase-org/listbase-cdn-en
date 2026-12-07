@@ -1,12 +1,12 @@
 {
   "lang": "en",
-  "generated": "2026-12-07T02:17:13.133Z",
-  "total_datasets": 6102,
-  "total_records": 2728436,
+  "generated": "2026-12-07T02:17:23.410Z",
+  "total_datasets": 6103,
+  "total_records": 2728501,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 21
+      "dataset_count": 22
     },
     {
       "id": "business",
@@ -321,6 +321,35 @@
         "xlsx": {
           "name": "en-pig-breeds-english-speaking-countries_EN.xlsx",
           "size": 8247
+        }
+      }
+    },
+    {
+      "id": "en-queensland-sugar-mills",
+      "name": "Sugar Mills in Queensland",
+      "category": "agriculture",
+      "record_count": 65,
+      "columns": [
+        "name",
+        "location",
+        "local_government_area",
+        "status",
+        "crush_capacity_mt_per_year",
+        "notes",
+        "latitude",
+        "longitude"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_sugar_mills_in_Queensland",
+      "updated": "2026-12",
+      "size": 25094,
+      "files": {
+        "csv": {
+          "name": "en-queensland-sugar-mills_EN.csv",
+          "size": 11187
+        },
+        "xlsx": {
+          "name": "en-queensland-sugar-mills_EN.xlsx",
+          "size": 12168
         }
       }
     },
