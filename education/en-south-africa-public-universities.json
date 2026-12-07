@@ -1,0 +1,326 @@
+{
+  "id": "en-south-africa-public-universities",
+  "name": "Public Universities in South Africa",
+  "title": "Public Universities in South Africa",
+  "description": "South Africa's 26 public universities (traditional, comprehensive and universities of technology) with nickname, founding date, total student enrolment (with reference year where given), campus locations and language of instruction.",
+  "category": "education",
+  "source": "https://en.wikipedia.org/wiki/List_of_universities_in_South_Africa",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_universities_in_South_Africa",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "institution",
+      "label": "Institution",
+      "type": "string"
+    },
+    {
+      "key": "nickname",
+      "label": "Nickname",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "string"
+    },
+    {
+      "key": "university_status",
+      "label": "University Status",
+      "type": "string"
+    },
+    {
+      "key": "total_students",
+      "label": "Total Students",
+      "type": "string"
+    },
+    {
+      "key": "locations",
+      "label": "Locations",
+      "type": "string"
+    },
+    {
+      "key": "medium",
+      "label": "Medium",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "institution": "University of Cape Town",
+      "nickname": "Ikeys / UCT",
+      "type": "Traditional university",
+      "founded": "1 October 1829",
+      "university_status": "2 April 1918",
+      "total_students": "29,427 (2024)",
+      "locations": "Cape Town",
+      "medium": "Eng"
+    },
+    {
+      "institution": "University of Fort Hare",
+      "nickname": "UFH / Blues",
+      "type": "Traditional university",
+      "founded": "1916",
+      "university_status": "",
+      "total_students": "13,000+ (2025)",
+      "locations": "Alice, East London, Bhisho",
+      "medium": "Eng"
+    },
+    {
+      "institution": "University of the Free State",
+      "nickname": "Kovsies / UFS",
+      "type": "Traditional university",
+      "founded": "28 January 1904",
+      "university_status": "1950",
+      "total_students": "40,248 (2025)",
+      "locations": "Bloemfontein, QwaQwa",
+      "medium": "Eng"
+    },
+    {
+      "institution": "University of KwaZulu-Natal",
+      "nickname": "UKZN / Natal / Impi",
+      "type": "Traditional university",
+      "founded": "1 January 2004",
+      "university_status": "1 January 2004",
+      "total_students": "46,000 (2025)",
+      "locations": "Durban, Pietermaritzburg, Pinetown, Westville",
+      "medium": "Eng"
+    },
+    {
+      "institution": "University of Limpopo",
+      "nickname": "Turfloop",
+      "type": "Traditional university",
+      "founded": "1 January 2005",
+      "university_status": "1 January 2005",
+      "total_students": "20,600",
+      "locations": "Polokwane, Turfloop",
+      "medium": "Eng"
+    },
+    {
+      "institution": "North-West University",
+      "nickname": "NWU / Pukke / Eagles",
+      "type": "Traditional university",
+      "founded": "1 January 2004",
+      "university_status": "1 January 2004",
+      "total_students": "55,096 (2025)",
+      "locations": "Mafikeng, Mankwe, Potchefstroom, Vanderbijlpark",
+      "medium": "Afr (Potchefstroom campus), Eng (Mafikeng campus), Setswana (Vaaldriehoek campus)"
+    },
+    {
+      "institution": "University of Pretoria",
+      "nickname": "Tuks / Tukkies / UP",
+      "type": "Traditional university",
+      "founded": "4 March 1908",
+      "university_status": "10 October 1930",
+      "total_students": "56,453",
+      "locations": "Pretoria, Johannesburg 3",
+      "medium": "Eng"
+    },
+    {
+      "institution": "Rhodes University",
+      "nickname": "Rhodes / RU",
+      "type": "Traditional university",
+      "founded": "31 May 1904",
+      "university_status": "10 March 1951",
+      "total_students": "6,700",
+      "locations": "Grahamstown",
+      "medium": "Eng"
+    },
+    {
+      "institution": "Sefako Makgatho Health Sciences University 4",
+      "nickname": "SMU (formerly MEDUNSA)",
+      "type": "Traditional university",
+      "founded": "16 May 2014",
+      "university_status": "16 May 2014",
+      "total_students": "6,410 (2018)",
+      "locations": "Ga-Rankuwa, Pretoria",
+      "medium": "Eng"
+    },
+    {
+      "institution": "Stellenbosch University",
+      "nickname": "Maties, Stellies",
+      "type": "Traditional university",
+      "founded": "1866",
+      "university_status": "2 April 1918",
+      "total_students": "34,000 (2025)",
+      "locations": "Stellenbosch, Saldanha Bay, Bellville, Tygerberg",
+      "medium": "Eng, Afr"
+    },
+    {
+      "institution": "University of the Western Cape",
+      "nickname": "UWC / Bush / U Dubs",
+      "type": "Traditional university",
+      "founded": "1959",
+      "university_status": "1970",
+      "total_students": "15,226",
+      "locations": "Bellville",
+      "medium": "Eng"
+    },
+    {
+      "institution": "University of the Witwatersrand",
+      "nickname": "Wits, Witsies",
+      "type": "Traditional university",
+      "founded": "1896",
+      "university_status": "1922",
+      "total_students": "41,702 (2025)",
+      "locations": "Johannesburg",
+      "medium": "Eng"
+    },
+    {
+      "institution": "University of Johannesburg",
+      "nickname": "UJ",
+      "type": "Comprehensive university",
+      "founded": "1 January 2005 (1967 as RAU, Technikon Witwatersrand and the East Rand campus of Vista University)",
+      "university_status": "",
+      "total_students": "54,525 (2025)",
+      "locations": "Johannesburg, Soweto",
+      "medium": "Eng"
+    },
+    {
+      "institution": "Nelson Mandela University",
+      "nickname": "Madibaz / NMU",
+      "type": "Comprehensive university",
+      "founded": "1 January 2005 (1964 as UPE)",
+      "university_status": "",
+      "total_students": "22,652",
+      "locations": "Gqeberha, George",
+      "medium": "Eng"
+    },
+    {
+      "institution": "University of South Africa",
+      "nickname": "Unisa",
+      "type": "Comprehensive university",
+      "founded": "1873 (UCGH)",
+      "university_status": "",
+      "total_students": "370,000+ (2025)",
+      "locations": "Distance education, headquartered in Pretoria, campuses and regional offices nationwide",
+      "medium": "Eng"
+    },
+    {
+      "institution": "University of Venda",
+      "nickname": "Univen",
+      "type": "Comprehensive university",
+      "founded": "1982",
+      "university_status": "",
+      "total_students": "10,968",
+      "locations": "Thohoyandou",
+      "medium": "Eng"
+    },
+    {
+      "institution": "Walter Sisulu University",
+      "nickname": "WSU/ALL BLACKS",
+      "type": "Comprehensive university",
+      "founded": "1977 (Unitra)",
+      "university_status": "",
+      "total_students": "32,081 (2018)",
+      "locations": "East London, Butterworth, Mthatha, Queenstown",
+      "medium": "Eng"
+    },
+    {
+      "institution": "University of Zululand",
+      "nickname": "UniZulu",
+      "type": "Comprehensive university",
+      "founded": "1960",
+      "university_status": "",
+      "total_students": "6,825",
+      "locations": "Empangeni",
+      "medium": "Eng"
+    },
+    {
+      "institution": "Cape Peninsula University of Technology",
+      "nickname": "CPUT/Cats",
+      "type": "Universities of technology",
+      "founded": "2005",
+      "university_status": "2005",
+      "total_students": "35,000+ (2026)",
+      "locations": "Bellville, Cape Town",
+      "medium": "Eng"
+    },
+    {
+      "institution": "Central University of Technology",
+      "nickname": "CUT/Ixias",
+      "type": "Universities of technology",
+      "founded": "1981",
+      "university_status": "",
+      "total_students": "22,380 (2026)",
+      "locations": "Bloemfontein, Welkom",
+      "medium": "Eng"
+    },
+    {
+      "institution": "Durban University of Technology",
+      "nickname": "DUT",
+      "type": "Universities of technology",
+      "founded": "2002",
+      "university_status": "2002",
+      "total_students": "23,000",
+      "locations": "Durban, Pietermaritzburg",
+      "medium": "Eng"
+    },
+    {
+      "institution": "Mangosuthu University of Technology",
+      "nickname": "MUT",
+      "type": "Universities of technology",
+      "founded": "1979",
+      "university_status": "2007",
+      "total_students": "14,500 (2025)",
+      "locations": "Umlazi",
+      "medium": "Eng"
+    },
+    {
+      "institution": "University of Mpumalanga",
+      "nickname": "UMP",
+      "type": "Universities of technology",
+      "founded": "2013",
+      "university_status": "2013",
+      "total_students": "",
+      "locations": "Mbombela",
+      "medium": "Eng"
+    },
+    {
+      "institution": "Sol Plaatje University",
+      "nickname": "SPU",
+      "type": "Universities of technology",
+      "founded": "2013",
+      "university_status": "2013",
+      "total_students": "",
+      "locations": "Kimberley, Northern Cape",
+      "medium": "Eng"
+    },
+    {
+      "institution": "Tshwane University of Technology",
+      "nickname": "TUT/Vikings",
+      "type": "Universities of technology",
+      "founded": "2003",
+      "university_status": "2003",
+      "total_students": "66,209 (2025)",
+      "locations": "Pretoria, Mbombela, Polokwane, Ga-Rankuwa, Soshanguve, Witbank",
+      "medium": "Eng"
+    },
+    {
+      "institution": "Vaal University of Technology",
+      "nickname": "VUT",
+      "type": "Universities of technology",
+      "founded": "1966",
+      "university_status": "2003",
+      "total_students": "17,000",
+      "locations": "Vanderbijlpark, Secunda, Kempton Park, Klerksdorp, Upington",
+      "medium": "Eng"
+    }
+  ],
+  "meta": {
+    "title": "Public Universities in South Africa - Free Download",
+    "description": "South Africa's 26 public universities (traditional, comprehensive and universities of technology) with nickname, founding date, total student enrolment (with reference year where given), campus locations and language of instruction. Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Public Universities in South Africa | ListBase",
+    "seo_description": "Download Public Universities in South Africa — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://en.wikipedia.org/wiki/List_of_universities_in_South_Africa"
+    ]
+  }
+}

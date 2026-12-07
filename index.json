@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-07T02:17:23.410Z",
-  "total_datasets": 6103,
-  "total_records": 2728501,
+  "generated": "2026-12-07T02:17:34.728Z",
+  "total_datasets": 6104,
+  "total_records": 2728527,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 22
+      "dataset_count": 23
     },
     {
       "id": "entertainment",
@@ -8831,6 +8831,35 @@
         "xlsx": {
           "name": "en-russell-group-universities_EN.xlsx",
           "size": 8179
+        }
+      }
+    },
+    {
+      "id": "en-south-africa-public-universities",
+      "name": "Public Universities in South Africa",
+      "category": "education",
+      "record_count": 26,
+      "columns": [
+        "institution",
+        "nickname",
+        "type",
+        "founded",
+        "university_status",
+        "total_students",
+        "locations",
+        "medium"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_universities_in_South_Africa",
+      "updated": "2026-12",
+      "size": 10579,
+      "files": {
+        "csv": {
+          "name": "en-south-africa-public-universities_EN.csv",
+          "size": 3879
+        },
+        "xlsx": {
+          "name": "en-south-africa-public-universities_EN.xlsx",
+          "size": 9077
         }
       }
     },
