@@ -1,12 +1,12 @@
 {
   "lang": "en",
-  "generated": "2026-12-08T02:11:58.205Z",
-  "total_datasets": 6106,
-  "total_records": 2728894,
+  "generated": "2026-12-08T02:12:09.617Z",
+  "total_datasets": 6107,
+  "total_records": 2728990,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 22
+      "dataset_count": 23
     },
     {
       "id": "business",
@@ -375,6 +375,33 @@
         "xlsx": {
           "name": "en-scottish-animal-breeds_EN.xlsx",
           "size": 8300
+        }
+      }
+    },
+    {
+      "id": "en-state-and-provincial-fairs",
+      "name": "State Fairs in the United States and Provincial Fairs in Canada",
+      "category": "agriculture",
+      "record_count": 96,
+      "columns": [
+        "country",
+        "state_or_province",
+        "fair_name",
+        "location",
+        "attendance",
+        "attendance_year"
+      ],
+      "source": "https://en.wikipedia.org/wiki/State_fair",
+      "updated": "2026-12",
+      "size": 22806,
+      "files": {
+        "csv": {
+          "name": "en-state-and-provincial-fairs_EN.csv",
+          "size": 7272
+        },
+        "xlsx": {
+          "name": "en-state-and-provincial-fairs_EN.xlsx",
+          "size": 11067
         }
       }
     },
