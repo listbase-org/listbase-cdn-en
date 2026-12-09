@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-09T02:18:40.516Z",
-  "total_datasets": 6108,
-  "total_records": 2729096,
+  "generated": "2026-12-09T02:18:52.313Z",
+  "total_datasets": 6109,
+  "total_records": 2729112,
   "categories": [
     {
       "id": "agriculture",
@@ -106,7 +106,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 21
+      "dataset_count": 22
     }
   ],
   "datasets": [
@@ -169898,6 +169898,32 @@
         "xlsx": {
           "name": "en-irish-units-of-measurement_EN.xlsx",
           "size": 8201
+        }
+      }
+    },
+    {
+      "id": "en-penny-nail-sizes",
+      "name": "Penny Nail Sizes (US/UK \"d\" System)",
+      "category": "units",
+      "record_count": 16,
+      "columns": [
+        "penny_size",
+        "pennies",
+        "length_in",
+        "length_in_text",
+        "length_mm"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Penny_(unit)",
+      "updated": "2026-12",
+      "size": 3910,
+      "files": {
+        "csv": {
+          "name": "en-penny-nail-sizes_EN.csv",
+          "size": 504
+        },
+        "xlsx": {
+          "name": "en-penny-nail-sizes_EN.xlsx",
+          "size": 7259
         }
       }
     },
