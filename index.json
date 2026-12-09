@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-08T02:12:09.617Z",
-  "total_datasets": 6107,
-  "total_records": 2728990,
+  "generated": "2026-12-09T02:18:40.516Z",
+  "total_datasets": 6108,
+  "total_records": 2729096,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 22
+      "dataset_count": 23
     },
     {
       "id": "math",
@@ -110937,6 +110937,33 @@
         "xlsx": {
           "name": "en-chief-justices-of-new-zealand_EN.xlsx",
           "size": 7417
+        }
+      }
+    },
+    {
+      "id": "en-india-constitutional-amendments",
+      "name": "Amendments to the Constitution of India (1951–2023)",
+      "category": "law",
+      "record_count": 106,
+      "columns": [
+        "number",
+        "amendment",
+        "articles_amended",
+        "enforced_since",
+        "objectives",
+        "prime_minister"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_amendments_of_the_Constitution_of_India",
+      "updated": "2026-12",
+      "size": 45430,
+      "files": {
+        "csv": {
+          "name": "en-india-constitutional-amendments_EN.csv",
+          "size": 28143
+        },
+        "xlsx": {
+          "name": "en-india-constitutional-amendments_EN.xlsx",
+          "size": 18317
         }
       }
     },
