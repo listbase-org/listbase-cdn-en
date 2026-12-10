@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-10T02:11:47.982Z",
-  "total_datasets": 6111,
-  "total_records": 2729167,
+  "generated": "2026-12-10T02:12:00.433Z",
+  "total_datasets": 6112,
+  "total_records": 2729177,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 21
+      "dataset_count": 22
     },
     {
       "id": "tourism",
@@ -156963,6 +156963,30 @@
         "xlsx": {
           "name": "en-relative-time-expressions_EN.xlsx",
           "size": 7814
+        }
+      }
+    },
+    {
+      "id": "en-singapore-public-holidays",
+      "name": "Public Holidays in Singapore",
+      "category": "time",
+      "record_count": 10,
+      "columns": [
+        "date",
+        "name",
+        "remarks"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Singapore",
+      "updated": "2026-12",
+      "size": 3442,
+      "files": {
+        "csv": {
+          "name": "en-singapore-public-holidays_EN.csv",
+          "size": 1377
+        },
+        "xlsx": {
+          "name": "en-singapore-public-holidays_EN.xlsx",
+          "size": 7421
         }
       }
     },
