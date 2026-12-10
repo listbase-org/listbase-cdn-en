@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-09T02:19:01.332Z",
-  "total_datasets": 6110,
-  "total_records": 2729133,
+  "generated": "2026-12-10T02:11:47.982Z",
+  "total_datasets": 6111,
+  "total_records": 2729167,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 22
+      "dataset_count": 23
     },
     {
       "id": "transport",
@@ -157429,6 +157429,36 @@
         "xlsx": {
           "name": "en-gardens-in-england_EN.xlsx",
           "size": 11423
+        }
+      }
+    },
+    {
+      "id": "en-heritage-railways-wales-isle-of-man",
+      "name": "Heritage Railways in Wales and the Isle of Man",
+      "category": "tourism",
+      "record_count": 34,
+      "columns": [
+        "name",
+        "region",
+        "type",
+        "gauge",
+        "length",
+        "opened",
+        "closed",
+        "reopened",
+        "notes"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_British_heritage_and_private_railways",
+      "updated": "2026-12",
+      "size": 11818,
+      "files": {
+        "csv": {
+          "name": "en-heritage-railways-wales-isle-of-man_EN.csv",
+          "size": 4188
+        },
+        "xlsx": {
+          "name": "en-heritage-railways-wales-isle-of-man_EN.xlsx",
+          "size": 9154
         }
       }
     },
