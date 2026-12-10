@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-10T02:12:12.058Z",
-  "total_datasets": 6113,
-  "total_records": 2729213,
+  "generated": "2026-12-10T02:12:22.548Z",
+  "total_datasets": 6114,
+  "total_records": 2729270,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 23
+      "dataset_count": 24
     },
     {
       "id": "sports",
@@ -145329,6 +145329,36 @@
         "xlsx": {
           "name": "en-us-states-gun-death-rate-2024_EN.xlsx",
           "size": 8031
+        }
+      }
+    },
+    {
+      "id": "en-us-states-hispanic-latino-population",
+      "name": "U.S. States by Hispanic and Latino Population (2000–2020)",
+      "category": "society",
+      "record_count": 57,
+      "columns": [
+        "state",
+        "hispanic_2000",
+        "hispanic_2010",
+        "hispanic_2020",
+        "pct_2000",
+        "pct_2010",
+        "pct_2020",
+        "growth_2000_2010_pct",
+        "growth_2010_2020_pct"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_by_Hispanic_and_Latino_population",
+      "updated": "2026-12",
+      "size": 18007,
+      "files": {
+        "csv": {
+          "name": "en-us-states-hispanic-latino-population_EN.csv",
+          "size": 4146
+        },
+        "xlsx": {
+          "name": "en-us-states-hispanic-latino-population_EN.xlsx",
+          "size": 10285
         }
       }
     },
