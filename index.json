@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-10T02:12:00.433Z",
-  "total_datasets": 6112,
-  "total_records": 2729177,
+  "generated": "2026-12-10T02:12:12.058Z",
+  "total_datasets": 6113,
+  "total_records": 2729213,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 22
+      "dataset_count": 23
     },
     {
       "id": "sports",
@@ -145211,6 +145211,36 @@
         "xlsx": {
           "name": "en-us-secretaries-of-labor_EN.xlsx",
           "size": 9107
+        }
+      }
+    },
+    {
+      "id": "en-us-states-amish-population",
+      "name": "Amish Population by U.S. State and Canadian Province (1992–2026)",
+      "category": "society",
+      "record_count": 36,
+      "columns": [
+        "state",
+        "amish_1992",
+        "amish_2000",
+        "amish_2010",
+        "amish_2020",
+        "amish_2026",
+        "change_2020_2026_pct",
+        "pct_of_state_population",
+        "pct_of_us_amish"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_by_Amish_population",
+      "updated": "2026-12",
+      "size": 12180,
+      "files": {
+        "csv": {
+          "name": "en-us-states-amish-population_EN.csv",
+          "size": 2184
+        },
+        "xlsx": {
+          "name": "en-us-states-amish-population_EN.xlsx",
+          "size": 8754
         }
       }
     },

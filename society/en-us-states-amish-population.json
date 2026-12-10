@@ -1,0 +1,467 @@
+{
+  "id": "en-us-states-amish-population",
+  "name": "Amish Population by U.S. State and Canadian Province (1992–2026)",
+  "title": "Amish Population by U.S. State and Canadian Province (1992–2026)",
+  "description": "Amish population of U.S. states (and the Canadian provinces with Amish settlements) in 1992, 2000, 2010, 2020 and 2026, with change since 2020 and share of the state population and of the total U.S. Amish population.",
+  "category": "society",
+  "source": "https://en.wikipedia.org/wiki/List_of_U.S._states_by_Amish_population",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_U.S._states_by_Amish_population",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "state",
+      "label": "State",
+      "type": "string"
+    },
+    {
+      "key": "amish_1992",
+      "label": "Amish 1992",
+      "type": "number"
+    },
+    {
+      "key": "amish_2000",
+      "label": "Amish 2000",
+      "type": "number"
+    },
+    {
+      "key": "amish_2010",
+      "label": "Amish 2010",
+      "type": "number"
+    },
+    {
+      "key": "amish_2020",
+      "label": "Amish 2020",
+      "type": "number"
+    },
+    {
+      "key": "amish_2026",
+      "label": "Amish 2026",
+      "type": "number"
+    },
+    {
+      "key": "change_2020_2026_pct",
+      "label": "Change 2020 2026 Pct",
+      "type": "number"
+    },
+    {
+      "key": "pct_of_state_population",
+      "label": "Pct Of State Population",
+      "type": "number"
+    },
+    {
+      "key": "pct_of_us_amish",
+      "label": "Pct Of Us Amish",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "state": "Pennsylvania",
+      "amish_1992": 32710,
+      "amish_2000": 44620,
+      "amish_2010": 59350,
+      "amish_2020": 81500,
+      "amish_2026": 96535,
+      "change_2020_2026_pct": 18.4,
+      "pct_of_state_population": 0.74,
+      "pct_of_us_amish": 23.3
+    },
+    {
+      "state": "Ohio",
+      "amish_1992": 34830,
+      "amish_2000": 48545,
+      "amish_2010": 58590,
+      "amish_2020": 78280,
+      "amish_2026": 87760,
+      "change_2020_2026_pct": 12.1,
+      "pct_of_state_population": 0.74,
+      "pct_of_us_amish": 21.2
+    },
+    {
+      "state": "Indiana",
+      "amish_1992": 23405,
+      "amish_2000": 32840,
+      "amish_2010": 43710,
+      "amish_2020": 59305,
+      "amish_2026": 68025,
+      "change_2020_2026_pct": 14.7,
+      "pct_of_state_population": 0.97,
+      "pct_of_us_amish": 16.4
+    },
+    {
+      "state": "Wisconsin",
+      "amish_1992": 6785,
+      "amish_2000": 9390,
+      "amish_2010": 15360,
+      "amish_2020": 22235,
+      "amish_2026": 28940,
+      "change_2020_2026_pct": 30.2,
+      "pct_of_state_population": 0.48,
+      "pct_of_us_amish": 7
+    },
+    {
+      "state": "New York",
+      "amish_1992": 4050,
+      "amish_2000": 4505,
+      "amish_2010": 12015,
+      "amish_2020": 21230,
+      "amish_2026": 26320,
+      "change_2020_2026_pct": 24,
+      "pct_of_state_population": 0.13,
+      "pct_of_us_amish": 6.3
+    },
+    {
+      "state": "Michigan",
+      "amish_1992": 5150,
+      "amish_2000": 8495,
+      "amish_2010": 11350,
+      "amish_2020": 16525,
+      "amish_2026": 21110,
+      "change_2020_2026_pct": 27.7,
+      "pct_of_state_population": 0.21,
+      "pct_of_us_amish": 5.1
+    },
+    {
+      "state": "Missouri",
+      "amish_1992": 3745,
+      "amish_2000": 5480,
+      "amish_2010": 9475,
+      "amish_2020": 14520,
+      "amish_2026": 19360,
+      "change_2020_2026_pct": 33.3,
+      "pct_of_state_population": 0.31,
+      "pct_of_us_amish": 4.7
+    },
+    {
+      "state": "Kentucky",
+      "amish_1992": 2625,
+      "amish_2000": 4850,
+      "amish_2010": 7750,
+      "amish_2020": 13595,
+      "amish_2026": 17222,
+      "change_2020_2026_pct": 26.7,
+      "pct_of_state_population": 0.37,
+      "pct_of_us_amish": 4.1
+    },
+    {
+      "state": "Iowa",
+      "amish_1992": 3525,
+      "amish_2000": 4445,
+      "amish_2010": 7190,
+      "amish_2020": 9780,
+      "amish_2026": 11140,
+      "change_2020_2026_pct": 13.9,
+      "pct_of_state_population": 0.34,
+      "pct_of_us_amish": 2.7
+    },
+    {
+      "state": "Illinois",
+      "amish_1992": 2940,
+      "amish_2000": 3785,
+      "amish_2010": 6860,
+      "amish_2020": 7240,
+      "amish_2026": 9395,
+      "change_2020_2026_pct": 29.7,
+      "pct_of_state_population": 0.07,
+      "pct_of_us_amish": 2.2
+    },
+    {
+      "state": "Ontario",
+      "amish_1992": 2295,
+      "amish_2000": 3100,
+      "amish_2010": 4725,
+      "amish_2020": 5605,
+      "amish_2026": 6135,
+      "change_2020_2026_pct": 9.4,
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Minnesota",
+      "amish_1992": 1135,
+      "amish_2000": 1420,
+      "amish_2010": 3150,
+      "amish_2020": 4740,
+      "amish_2026": 5560,
+      "change_2020_2026_pct": 17.3,
+      "pct_of_state_population": 0.1,
+      "pct_of_us_amish": 1.3
+    },
+    {
+      "state": "Tennessee",
+      "amish_1992": 750,
+      "amish_2000": 1270,
+      "amish_2010": 2125,
+      "amish_2020": 3325,
+      "amish_2026": 4610,
+      "change_2020_2026_pct": 38.6,
+      "pct_of_state_population": 0.06,
+      "pct_of_us_amish": 1.1
+    },
+    {
+      "state": "Kansas",
+      "amish_1992": 675,
+      "amish_2000": 990,
+      "amish_2010": 1485,
+      "amish_2020": 2025,
+      "amish_2026": 3085,
+      "change_2020_2026_pct": 52.3,
+      "pct_of_state_population": 0.1,
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Virginia",
+      "amish_1992": 75,
+      "amish_2000": 335,
+      "amish_2010": 300,
+      "amish_2020": 1590,
+      "amish_2026": 2605,
+      "change_2020_2026_pct": 63.8,
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Delaware",
+      "amish_1992": 1200,
+      "amish_2000": 1080,
+      "amish_2010": 1350,
+      "amish_2020": 1750,
+      "amish_2026": 2155,
+      "change_2020_2026_pct": 23.1,
+      "pct_of_state_population": 0.2,
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Maryland",
+      "amish_1992": 810,
+      "amish_2000": 1020,
+      "amish_2010": 1350,
+      "amish_2020": 1650,
+      "amish_2026": 2020,
+      "change_2020_2026_pct": 22.4,
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Montana",
+      "amish_1992": 270,
+      "amish_2000": 335,
+      "amish_2010": 675,
+      "amish_2020": 935,
+      "amish_2026": 1630,
+      "change_2020_2026_pct": 74.3,
+      "pct_of_state_population": 0.14,
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Maine",
+      "amish_1992": "",
+      "amish_2000": 25,
+      "amish_2010": 225,
+      "amish_2020": 955,
+      "amish_2026": 1330,
+      "change_2020_2026_pct": 39.3,
+      "pct_of_state_population": 0.09,
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "West Virginia",
+      "amish_1992": "",
+      "amish_2000": 70,
+      "amish_2010": 225,
+      "amish_2020": 390,
+      "amish_2026": 1185,
+      "change_2020_2026_pct": 203.8,
+      "pct_of_state_population": 0.07,
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Colorado",
+      "amish_1992": "",
+      "amish_2000": "",
+      "amish_2010": 810,
+      "amish_2020": 650,
+      "amish_2026": 1000,
+      "change_2020_2026_pct": 53.8,
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Oklahoma",
+      "amish_1992": 540,
+      "amish_2000": 620,
+      "amish_2010": 675,
+      "amish_2020": 675,
+      "amish_2026": 790,
+      "change_2020_2026_pct": 17,
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Nebraska",
+      "amish_1992": "",
+      "amish_2000": "",
+      "amish_2010": 150,
+      "amish_2020": 355,
+      "amish_2026": 713,
+      "change_2020_2026_pct": 100.8,
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Wyoming",
+      "amish_1992": "",
+      "amish_2000": "",
+      "amish_2010": "",
+      "amish_2020": 220,
+      "amish_2026": 600,
+      "change_2020_2026_pct": 172.7,
+      "pct_of_state_population": 0.1,
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Prince Edward I.",
+      "amish_1992": "",
+      "amish_2000": "",
+      "amish_2010": "",
+      "amish_2020": 250,
+      "amish_2026": 330,
+      "change_2020_2026_pct": 32,
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "North Carolina",
+      "amish_1992": 75,
+      "amish_2000": 240,
+      "amish_2010": 75,
+      "amish_2020": 270,
+      "amish_2026": 265,
+      "change_2020_2026_pct": 1.8,
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Arkansas",
+      "amish_1992": "",
+      "amish_2000": 35,
+      "amish_2010": 225,
+      "amish_2020": 265,
+      "amish_2026": 250,
+      "change_2020_2026_pct": 5.6,
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Vermont",
+      "amish_1992": "",
+      "amish_2000": "",
+      "amish_2010": "",
+      "amish_2020": 95,
+      "amish_2026": 230,
+      "change_2020_2026_pct": 142.1,
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "South Dakota",
+      "amish_1992": "",
+      "amish_2000": "",
+      "amish_2010": 75,
+      "amish_2020": 60,
+      "amish_2026": 215,
+      "change_2020_2026_pct": 258.3,
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "New Brunswick",
+      "amish_1992": "",
+      "amish_2000": "",
+      "amish_2010": "",
+      "amish_2020": 70,
+      "amish_2026": 190,
+      "change_2020_2026_pct": 171.4,
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Mississippi",
+      "amish_1992": "",
+      "amish_2000": 90,
+      "amish_2010": 75,
+      "amish_2020": 290,
+      "amish_2026": 155,
+      "change_2020_2026_pct": 46.5,
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Idaho",
+      "amish_1992": "",
+      "amish_2000": 120,
+      "amish_2010": "",
+      "amish_2020": 55,
+      "amish_2026": 125,
+      "change_2020_2026_pct": 127.3,
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Florida",
+      "amish_1992": 75,
+      "amish_2000": 100,
+      "amish_2010": 75,
+      "amish_2020": 100,
+      "amish_2026": 100,
+      "change_2020_2026_pct": "",
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Texas",
+      "amish_1992": 405,
+      "amish_2000": 45,
+      "amish_2010": 75,
+      "amish_2020": 65,
+      "amish_2026": 60,
+      "change_2020_2026_pct": 7.7,
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "New Mexico",
+      "amish_1992": "",
+      "amish_2000": "",
+      "amish_2010": "",
+      "amish_2020": "",
+      "amish_2026": 35,
+      "change_2020_2026_pct": "",
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    },
+    {
+      "state": "Alabama",
+      "amish_1992": "",
+      "amish_2000": "",
+      "amish_2010": "",
+      "amish_2020": "",
+      "amish_2026": 20,
+      "change_2020_2026_pct": "",
+      "pct_of_state_population": "",
+      "pct_of_us_amish": ""
+    }
+  ],
+  "meta": {
+    "title": "Amish Population by U.S. State and Canadian Province (1992–2026) - Free Download",
+    "description": "Amish population of U.S. states (and the Canadian provinces with Amish settlements) in 1992, 2000, 2010, 2020 and 2026, with change since 2020 and share of the state population and of the total U.S. Amish population. Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Amish Population by U.S. State and Canadian Province (1992–2026) | ListBase",
+    "seo_description": "Download Amish Population by U.S. State and Canadian Province (1992–2026) — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://en.wikipedia.org/wiki/List_of_U.S._states_by_Amish_population"
+    ]
+  }
+}
