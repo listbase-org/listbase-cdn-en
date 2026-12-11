@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-11T02:17:53.000Z",
-  "total_datasets": 6116,
-  "total_records": 2729515,
+  "generated": "2026-12-11T02:18:04.685Z",
+  "total_datasets": 6117,
+  "total_records": 2729596,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 23
+      "dataset_count": 24
     },
     {
       "id": "language",
@@ -109288,6 +109288,33 @@
         "xlsx": {
           "name": "en-disasters-in-australia-by-death-toll_EN.xlsx",
           "size": 48548
+        }
+      }
+    },
+    {
+      "id": "en-english-civil-war-engagements",
+      "name": "Battles and Sieges of the English Civil War",
+      "category": "history",
+      "record_count": 81,
+      "columns": [
+        "name",
+        "location",
+        "start_date",
+        "end_date",
+        "result",
+        "section"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_military_engagements_of_the_English_Civil_War",
+      "updated": "2026-12",
+      "size": 20144,
+      "files": {
+        "csv": {
+          "name": "en-english-civil-war-engagements_EN.csv",
+          "size": 8510
+        },
+        "xlsx": {
+          "name": "en-english-civil-war-engagements_EN.xlsx",
+          "size": 10198
         }
       }
     },
