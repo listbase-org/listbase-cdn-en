@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-10T02:12:22.548Z",
-  "total_datasets": 6114,
-  "total_records": 2729270,
+  "generated": "2026-12-11T02:17:39.133Z",
+  "total_datasets": 6115,
+  "total_records": 2729322,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 23
+      "dataset_count": 24
     },
     {
       "id": "entertainment",
@@ -8887,6 +8887,33 @@
         "xlsx": {
           "name": "en-south-africa-public-universities_EN.xlsx",
           "size": 9077
+        }
+      }
+    },
+    {
+      "id": "en-uk-medical-schools",
+      "name": "Medical Schools in the United Kingdom",
+      "category": "education",
+      "record_count": 52,
+      "columns": [
+        "name",
+        "university",
+        "nation",
+        "established",
+        "degree_awarded",
+        "notes"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_medical_schools_in_the_United_Kingdom",
+      "updated": "2026-12",
+      "size": 19742,
+      "files": {
+        "csv": {
+          "name": "en-uk-medical-schools_EN.csv",
+          "size": 11349
+        },
+        "xlsx": {
+          "name": "en-uk-medical-schools_EN.xlsx",
+          "size": 11780
         }
       }
     },
