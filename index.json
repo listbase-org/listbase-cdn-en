@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-11T02:17:39.133Z",
-  "total_datasets": 6115,
-  "total_records": 2729322,
+  "generated": "2026-12-11T02:17:53.000Z",
+  "total_datasets": 6116,
+  "total_records": 2729515,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 24
+      "dataset_count": 25
     },
     {
       "id": "entertainment",
@@ -8800,6 +8800,33 @@
         "xlsx": {
           "name": "en-new-zealand-universities_EN.xlsx",
           "size": 7200
+        }
+      }
+    },
+    {
+      "id": "en-nigeria-universities",
+      "name": "Universities in Nigeria",
+      "category": "education",
+      "record_count": 193,
+      "columns": [
+        "name",
+        "abbreviation",
+        "state",
+        "location",
+        "funding",
+        "founded"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_universities_in_Nigeria",
+      "updated": "2026-12",
+      "size": 39044,
+      "files": {
+        "csv": {
+          "name": "en-nigeria-universities_EN.csv",
+          "size": 14373
+        },
+        "xlsx": {
+          "name": "en-nigeria-universities_EN.xlsx",
+          "size": 15759
         }
       }
     },
