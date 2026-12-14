@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-14T02:21:10.882Z",
-  "total_datasets": 6118,
-  "total_records": 2729973,
+  "generated": "2026-12-14T02:21:22.496Z",
+  "total_datasets": 6119,
+  "total_records": 2729985,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 22
+      "dataset_count": 23
     },
     {
       "id": "tourism",
@@ -157025,6 +157025,29 @@
         "xlsx": {
           "name": "en-ireland-public-holidays_EN.xlsx",
           "size": 7694
+        }
+      }
+    },
+    {
+      "id": "en-kenya-public-holidays",
+      "name": "Public Holidays in Kenya",
+      "category": "time",
+      "record_count": 12,
+      "columns": [
+        "date",
+        "name"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Kenya",
+      "updated": "2026-12",
+      "size": 2377,
+      "files": {
+        "csv": {
+          "name": "en-kenya-public-holidays_EN.csv",
+          "size": 642
+        },
+        "xlsx": {
+          "name": "en-kenya-public-holidays_EN.xlsx",
+          "size": 7119
         }
       }
     },
