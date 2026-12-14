@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-14T02:21:22.496Z",
-  "total_datasets": 6119,
-  "total_records": 2729985,
+  "generated": "2026-12-14T02:21:32.959Z",
+  "total_datasets": 6120,
+  "total_records": 2729998,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 23
+      "dataset_count": 24
     },
     {
       "id": "math",
@@ -111211,6 +111211,33 @@
         "xlsx": {
           "name": "en-solicitors-general-england-wales_EN.xlsx",
           "size": 10070
+        }
+      }
+    },
+    {
+      "id": "en-us-courts-of-appeals",
+      "name": "United States Courts of Appeals (Federal Circuits)",
+      "category": "law",
+      "record_count": 13,
+      "columns": [
+        "circuit",
+        "supervising_justice",
+        "authorized_judges",
+        "population",
+        "percent_of_us_population",
+        "population_per_authorized_judge"
+      ],
+      "source": "https://en.wikipedia.org/wiki/United_States_courts_of_appeals",
+      "updated": "2026-12",
+      "size": 5245,
+      "files": {
+        "csv": {
+          "name": "en-us-courts-of-appeals_EN.csv",
+          "size": 875
+        },
+        "xlsx": {
+          "name": "en-us-courts-of-appeals_EN.xlsx",
+          "size": 7463
         }
       }
     },
