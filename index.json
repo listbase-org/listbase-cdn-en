@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-11T02:18:04.685Z",
-  "total_datasets": 6117,
-  "total_records": 2729596,
+  "generated": "2026-12-14T02:21:10.882Z",
+  "total_datasets": 6118,
+  "total_records": 2729973,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 23
+      "dataset_count": 24
     },
     {
       "id": "politics",
@@ -111925,6 +111925,33 @@
         "xlsx": {
           "name": "en-brit-award-british-album-of-the-year_EN.xlsx",
           "size": 15200
+        }
+      }
+    },
+    {
+      "id": "en-grammy-record-of-the-year",
+      "name": "Grammy Award for Record of the Year – Winners and Nominees",
+      "category": "music",
+      "record_count": 377,
+      "columns": [
+        "year",
+        "ceremony_note",
+        "record",
+        "artist",
+        "production_team",
+        "result"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Grammy_Award_for_Record_of_the_Year",
+      "updated": "2026-12",
+      "size": 97644,
+      "files": {
+        "csv": {
+          "name": "en-grammy-record-of-the-year_EN.csv",
+          "size": 48223
+        },
+        "xlsx": {
+          "name": "en-grammy-record-of-the-year_EN.xlsx",
+          "size": 30399
         }
       }
     },
