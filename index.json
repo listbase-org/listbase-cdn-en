@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-14T02:21:32.959Z",
-  "total_datasets": 6120,
-  "total_records": 2729998,
+  "generated": "2026-12-15T02:16:08.405Z",
+  "total_datasets": 6121,
+  "total_records": 2730048,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 24
+      "dataset_count": 25
     },
     {
       "id": "math",
@@ -110931,6 +110931,36 @@
         "xlsx": {
           "name": "en-attorneys-general-england-wales_EN.xlsx",
           "size": 9845
+        }
+      }
+    },
+    {
+      "id": "en-attorneys-general-of-australia",
+      "name": "Attorneys-General of Australia (1901–present)",
+      "category": "law",
+      "record_count": 50,
+      "columns": [
+        "order",
+        "attorney_general",
+        "party",
+        "prime_minister",
+        "prior_legal_experience",
+        "alma_mater",
+        "term_start",
+        "term_end",
+        "term_in_office"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Attorney-General_of_Australia",
+      "updated": "2026-12",
+      "size": 19556,
+      "files": {
+        "csv": {
+          "name": "en-attorneys-general-of-australia_EN.csv",
+          "size": 6794
+        },
+        "xlsx": {
+          "name": "en-attorneys-general-of-australia_EN.xlsx",
+          "size": 10337
         }
       }
     },
