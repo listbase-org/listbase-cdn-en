@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-16T02:19:54.114Z",
-  "total_datasets": 6123,
-  "total_records": 2730259,
+  "generated": "2026-12-16T02:22:48.841Z",
+  "total_datasets": 6124,
+  "total_records": 2730334,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 23
+      "dataset_count": 24
     },
     {
       "id": "transport",
@@ -157789,6 +157789,37 @@
         "xlsx": {
           "name": "en-heritage-railways-wales-isle-of-man_EN.xlsx",
           "size": 9154
+        }
+      }
+    },
+    {
+      "id": "en-ireland-active-lighthouses",
+      "name": "Active Lighthouses in Ireland",
+      "category": "tourism",
+      "record_count": 75,
+      "columns": [
+        "name",
+        "location",
+        "county",
+        "water_body",
+        "year_built",
+        "tower_height_m",
+        "focal_height_m",
+        "range_nmi",
+        "latitude",
+        "longitude"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_Ireland",
+      "updated": "2026-12",
+      "size": 25203,
+      "files": {
+        "csv": {
+          "name": "en-ireland-active-lighthouses_EN.csv",
+          "size": 7956
+        },
+        "xlsx": {
+          "name": "en-ireland-active-lighthouses_EN.xlsx",
+          "size": 11794
         }
       }
     },
