@@ -1,0 +1,288 @@
+{
+  "id": "en-singapore-hospitals",
+  "name": "Hospitals in Singapore",
+  "title": "Hospitals in Singapore",
+  "description": "General, community and psychiatric hospitals in Singapore with year opened, district, ownership (public cluster or private operator), and number of beds.",
+  "category": "health",
+  "source": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+  "updated": "2026-12",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "hospital_type",
+      "label": "Hospital Type",
+      "type": "string"
+    },
+    {
+      "key": "opened",
+      "label": "Opened",
+      "type": "number"
+    },
+    {
+      "key": "district",
+      "label": "District",
+      "type": "string"
+    },
+    {
+      "key": "ownership",
+      "label": "Ownership",
+      "type": "string"
+    },
+    {
+      "key": "beds",
+      "label": "Beds",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Changi General Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 1998,
+      "district": "Simei",
+      "ownership": "Public (SingHealth)",
+      "beds": 1132
+    },
+    {
+      "name": "KK Women's and Children's Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 1858,
+      "district": "Rochor",
+      "ownership": "Public (SingHealth)",
+      "beds": 864
+    },
+    {
+      "name": "Sengkang General Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 2018,
+      "district": "Sengkang",
+      "ownership": "Public (SingHealth)",
+      "beds": 920
+    },
+    {
+      "name": "Singapore General Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 1821,
+      "district": "Outram",
+      "ownership": "Public (SingHealth)",
+      "beds": 1931
+    },
+    {
+      "name": "Khoo Teck Puat Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 2010,
+      "district": "Yishun",
+      "ownership": "Public (National Healthcare Group)",
+      "beds": 795
+    },
+    {
+      "name": "Tan Tock Seng Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 1844,
+      "district": "Novena",
+      "ownership": "Public (National Healthcare Group)",
+      "beds": 1700
+    },
+    {
+      "name": "Woodlands Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 2023,
+      "district": "Woodlands",
+      "ownership": "Public (National Healthcare Group)",
+      "beds": 1800
+    },
+    {
+      "name": "Alexandra Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 1938,
+      "district": "Queenstown",
+      "ownership": "Public (National University Health System)",
+      "beds": 326
+    },
+    {
+      "name": "National University Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 1985,
+      "district": "Kent Ridge",
+      "ownership": "Public (National University Health System)",
+      "beds": 1700
+    },
+    {
+      "name": "Ng Teng Fong General Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 2015,
+      "district": "Jurong East",
+      "ownership": "Public (National University Health System)",
+      "beds": 700
+    },
+    {
+      "name": "Mount Alvernia Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 1961,
+      "district": "Marymount",
+      "ownership": "Not-for-Profit",
+      "beds": 319
+    },
+    {
+      "name": "Crawfurd Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 2012,
+      "district": "Bukit Timah",
+      "ownership": "Private",
+      "beds": 31
+    },
+    {
+      "name": "Farrer Park Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 2016,
+      "district": "Farrer Park",
+      "ownership": "Private",
+      "beds": 121
+    },
+    {
+      "name": "Gleneagles Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 1957,
+      "district": "Tanglin",
+      "ownership": "Private (Parkway Pantai)",
+      "beds": 257
+    },
+    {
+      "name": "Mount Elizabeth Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 1979,
+      "district": "Orchard",
+      "ownership": "Private (Parkway Pantai)",
+      "beds": 345
+    },
+    {
+      "name": "Mount Elizabeth Novena Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 2012,
+      "district": "Novena",
+      "ownership": "Private (Parkway Pantai)",
+      "beds": 333
+    },
+    {
+      "name": "Parkway East Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 1942,
+      "district": "Joo Chiat",
+      "ownership": "Private (Parkway Pantai)",
+      "beds": 143
+    },
+    {
+      "name": "Raffles Hospital",
+      "hospital_type": "General / acute hospital",
+      "opened": 2002,
+      "district": "Bugis",
+      "ownership": "Private (Raffles Medical Group)",
+      "beds": 380
+    },
+    {
+      "name": "Thomson Medical Centre",
+      "hospital_type": "General / acute hospital",
+      "opened": 1979,
+      "district": "Thomson",
+      "ownership": "Private (Thomson Medical Group)",
+      "beds": 187
+    },
+    {
+      "name": "Outram Community Hospital",
+      "hospital_type": "Community hospital",
+      "opened": 2019,
+      "district": "Bukit Merah",
+      "ownership": "Public (SingHealth)",
+      "beds": 382
+    },
+    {
+      "name": "Sengkang Community Hospital",
+      "hospital_type": "Community hospital",
+      "opened": 2018,
+      "district": "Sengkang",
+      "ownership": "Public (SingHealth)",
+      "beds": 400
+    },
+    {
+      "name": "Woodlands Hospital",
+      "hospital_type": "Community hospital",
+      "opened": 2023,
+      "district": "Woodlands",
+      "ownership": "Public (National Healthcare Group)",
+      "beds": ""
+    },
+    {
+      "name": "Yishun Community Hospital",
+      "hospital_type": "Community hospital",
+      "opened": 2015,
+      "district": "Yishun",
+      "ownership": "Public (National Healthcare Group)",
+      "beds": 224
+    },
+    {
+      "name": "Jurong Community Hospital",
+      "hospital_type": "Community hospital",
+      "opened": 2015,
+      "district": "Jurong East",
+      "ownership": "Public (National University Health System)",
+      "beds": 400
+    },
+    {
+      "name": "Ang Mo Kio - Thye Hua Kwan Hospital",
+      "hospital_type": "Community hospital",
+      "opened": 1993,
+      "district": "Ang Mo Kio",
+      "ownership": "Not-for-Profit",
+      "beds": 360
+    },
+    {
+      "name": "Ren Ci Community Hospital",
+      "hospital_type": "Community hospital",
+      "opened": 1994,
+      "district": "Novena",
+      "ownership": "Not-for-Profit",
+      "beds": ""
+    },
+    {
+      "name": "St. Andrew's Community Hospital",
+      "hospital_type": "Community hospital",
+      "opened": 1992,
+      "district": "Simei",
+      "ownership": "Not-for-Profit",
+      "beds": 277
+    },
+    {
+      "name": "St Luke's Hospital",
+      "hospital_type": "Community hospital",
+      "opened": 1996,
+      "district": "Bukit Batok",
+      "ownership": "Not-for-Profit",
+      "beds": ""
+    },
+    {
+      "name": "Institute of Mental Health",
+      "hospital_type": "Psychiatric hospital",
+      "opened": 1841,
+      "district": "Hougang",
+      "ownership": "Public (National Healthcare Group)",
+      "beds": 2010
+    }
+  ],
+  "meta": {
+    "title": "Hospitals in Singapore - Free Download",
+    "description": "General, community and psychiatric hospitals in Singapore with year opened, district, ownership (public cluster or private operator), and number of beds. Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hospitals in Singapore | ListBase",
+    "seo_description": "Download Hospitals in Singapore — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore"
+    ]
+  }
+}

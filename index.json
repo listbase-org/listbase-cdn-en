@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-16T02:15:44.158Z",
-  "total_datasets": 6122,
-  "total_records": 2730230,
+  "generated": "2026-12-16T02:19:54.114Z",
+  "total_datasets": 6123,
+  "total_records": 2730259,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 25
+      "dataset_count": 26
     },
     {
       "id": "history",
@@ -108540,6 +108540,33 @@
         "xlsx": {
           "name": "en-nz-hospitals_EN.xlsx",
           "size": 19718
+        }
+      }
+    },
+    {
+      "id": "en-singapore-hospitals",
+      "name": "Hospitals in Singapore",
+      "category": "health",
+      "record_count": 29,
+      "columns": [
+        "name",
+        "hospital_type",
+        "opened",
+        "district",
+        "ownership",
+        "beds"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+      "updated": "2026-12",
+      "size": 8203,
+      "files": {
+        "csv": {
+          "name": "en-singapore-hospitals_EN.csv",
+          "size": 3078
+        },
+        "xlsx": {
+          "name": "en-singapore-hospitals_EN.xlsx",
+          "size": 8191
         }
       }
     },
