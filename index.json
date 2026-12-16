@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-15T02:16:08.405Z",
-  "total_datasets": 6121,
-  "total_records": 2730048,
+  "generated": "2026-12-16T02:15:44.158Z",
+  "total_datasets": 6122,
+  "total_records": 2730230,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 24
+      "dataset_count": 25
     },
     {
       "id": "history",
@@ -108509,6 +108509,37 @@
         "xlsx": {
           "name": "covid19-worldwide-daily_EN.xlsx",
           "size": 46375
+        }
+      }
+    },
+    {
+      "id": "en-nz-hospitals",
+      "name": "Hospitals in New Zealand",
+      "category": "health",
+      "record_count": 182,
+      "columns": [
+        "name",
+        "location",
+        "territorial_authority",
+        "region",
+        "type",
+        "former_dhb",
+        "beds",
+        "services",
+        "latitude",
+        "longitude"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_hospitals_in_New_Zealand",
+      "updated": "2026-12",
+      "size": 63849,
+      "files": {
+        "csv": {
+          "name": "en-nz-hospitals_EN.csv",
+          "size": 25742
+        },
+        "xlsx": {
+          "name": "en-nz-hospitals_EN.xlsx",
+          "size": 19718
         }
       }
     },
