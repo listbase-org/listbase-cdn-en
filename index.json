@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-17T02:15:05.630Z",
-  "total_datasets": 6125,
-  "total_records": 2730467,
+  "generated": "2026-12-17T02:22:05.854Z",
+  "total_datasets": 6126,
+  "total_records": 2730514,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 82
+      "dataset_count": 83
     },
     {
       "id": "society",
@@ -143507,6 +143507,32 @@
         "xlsx": {
           "name": "emerging-technologies_EN.xlsx",
           "size": 15709
+        }
+      }
+    },
+    {
+      "id": "en-us-state-fossils",
+      "name": "U.S. State Fossils",
+      "category": "science",
+      "record_count": 47,
+      "columns": [
+        "state",
+        "geologic_age",
+        "common_name",
+        "binomial_name",
+        "year_adopted"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_U.S._state_fossils",
+      "updated": "2026-12",
+      "size": 10837,
+      "files": {
+        "csv": {
+          "name": "en-us-state-fossils_EN.csv",
+          "size": 3640
+        },
+        "xlsx": {
+          "name": "en-us-state-fossils_EN.xlsx",
+          "size": 9347
         }
       }
     },
