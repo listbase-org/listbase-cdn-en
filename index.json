@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-17T02:22:05.854Z",
-  "total_datasets": 6126,
-  "total_records": 2730514,
+  "generated": "2026-12-18T02:22:44.342Z",
+  "total_datasets": 6127,
+  "total_records": 2730708,
   "categories": [
     {
       "id": "agriculture",
@@ -106,7 +106,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 22
+      "dataset_count": 23
     }
   ],
   "datasets": [
@@ -170588,6 +170588,31 @@
         "xlsx": {
           "name": "en-us-dimensional-lumber-sizes_EN.xlsx",
           "size": 7359
+        }
+      }
+    },
+    {
+      "id": "en-us-drill-bit-sizes",
+      "name": "US Fractional, Number, and Letter Gauge Drill Bit Sizes",
+      "category": "units",
+      "record_count": 194,
+      "columns": [
+        "series",
+        "size",
+        "inches",
+        "mm"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 21609,
+      "files": {
+        "csv": {
+          "name": "en-us-drill-bit-sizes_EN.csv",
+          "size": 6542
+        },
+        "xlsx": {
+          "name": "en-us-drill-bit-sizes_EN.xlsx",
+          "size": 11686
         }
       }
     },
