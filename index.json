@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-18T02:22:44.342Z",
-  "total_datasets": 6127,
-  "total_records": 2730708,
+  "generated": "2026-12-18T02:22:53.778Z",
+  "total_datasets": 6128,
+  "total_records": 2730846,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 24
+      "dataset_count": 25
     },
     {
       "id": "transport",
@@ -158009,6 +158009,32 @@
         "xlsx": {
           "name": "en-us-most-visited-museums_EN.xlsx",
           "size": 8589
+        }
+      }
+    },
+    {
+      "id": "en-us-national-monuments",
+      "name": "National Monuments of the United States",
+      "category": "tourism",
+      "record_count": 138,
+      "columns": [
+        "name",
+        "location",
+        "agency",
+        "date_established",
+        "area"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 35467,
+      "files": {
+        "csv": {
+          "name": "en-us-national-monuments_EN.csv",
+          "size": 19486
+        },
+        "xlsx": {
+          "name": "en-us-national-monuments_EN.xlsx",
+          "size": 16910
         }
       }
     },
