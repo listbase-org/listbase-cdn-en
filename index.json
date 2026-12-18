@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-18T02:22:53.778Z",
-  "total_datasets": 6128,
-  "total_records": 2730846,
+  "generated": "2026-12-18T02:23:04.377Z",
+  "total_datasets": 6129,
+  "total_records": 2730881,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 24
+      "dataset_count": 25
     },
     {
       "id": "language",
@@ -109452,6 +109452,32 @@
         "xlsx": {
           "name": "en-roman-hoards-great-britain_EN.xlsx",
           "size": 19864
+        }
+      }
+    },
+    {
+      "id": "en-uk-world-heritage-sites",
+      "name": "UNESCO World Heritage Sites in the United Kingdom",
+      "category": "history",
+      "record_count": 35,
+      "columns": [
+        "site",
+        "location",
+        "year_listed",
+        "unesco_data",
+        "description"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 23707,
+      "files": {
+        "csv": {
+          "name": "en-uk-world-heritage-sites_EN.csv",
+          "size": 18269
+        },
+        "xlsx": {
+          "name": "en-uk-world-heritage-sites_EN.xlsx",
+          "size": 14725
         }
       }
     },
