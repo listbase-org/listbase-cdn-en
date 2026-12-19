@@ -1,12 +1,12 @@
 {
   "lang": "en",
-  "generated": "2026-12-18T02:23:04.377Z",
-  "total_datasets": 6129,
-  "total_records": 2730881,
+  "generated": "2026-12-19T02:20:56.603Z",
+  "total_datasets": 6130,
+  "total_records": 2731050,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 23
+      "dataset_count": 24
     },
     {
       "id": "business",
@@ -271,6 +271,31 @@
         "xlsx": {
           "name": "en-canada-hog-inventory-by-province_EN.xlsx",
           "size": 11573
+        }
+      }
+    },
+    {
+      "id": "en-goat-breeds",
+      "name": "List of Goat Breeds",
+      "category": "agriculture",
+      "record_count": 169,
+      "columns": [
+        "name",
+        "other_names",
+        "origin",
+        "purpose"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_goat_breeds",
+      "updated": "2026-12",
+      "size": 23056,
+      "files": {
+        "csv": {
+          "name": "en-goat-breeds_EN.csv",
+          "size": 7448
+        },
+        "xlsx": {
+          "name": "en-goat-breeds_EN.xlsx",
+          "size": 12688
         }
       }
     },
