@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-19T02:20:56.603Z",
-  "total_datasets": 6130,
-  "total_records": 2731050,
+  "generated": "2026-12-19T02:21:10.417Z",
+  "total_datasets": 6131,
+  "total_records": 2731140,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 25
+      "dataset_count": 26
     },
     {
       "id": "language",
@@ -109262,6 +109262,34 @@
         "xlsx": {
           "name": "en-australian-victoria-cross-recipients_EN.xlsx",
           "size": 12769
+        }
+      }
+    },
+    {
+      "id": "en-castles-in-aberdeenshire",
+      "name": "Castles in Aberdeenshire, Scotland",
+      "category": "history",
+      "record_count": 90,
+      "columns": [
+        "name",
+        "type",
+        "date",
+        "condition",
+        "ownership",
+        "location",
+        "notes"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_castles_in_Aberdeenshire",
+      "updated": "2026-12",
+      "size": 23831,
+      "files": {
+        "csv": {
+          "name": "en-castles-in-aberdeenshire_EN.csv",
+          "size": 10162
+        },
+        "xlsx": {
+          "name": "en-castles-in-aberdeenshire_EN.xlsx",
+          "size": 12689
         }
       }
     },
