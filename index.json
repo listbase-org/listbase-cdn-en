@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-19T02:21:10.417Z",
-  "total_datasets": 6131,
-  "total_records": 2731140,
+  "generated": "2026-12-19T02:21:23.090Z",
+  "total_datasets": 6132,
+  "total_records": 2731214,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 25
+      "dataset_count": 26
     },
     {
       "id": "entertainment",
@@ -8766,6 +8766,29 @@
         "xlsx": {
           "name": "en-group-of-eight-universities-australia_EN.xlsx",
           "size": 7591
+        }
+      }
+    },
+    {
+      "id": "en-ireland-higher-education-institutions",
+      "name": "Higher Education Institutions in the Republic of Ireland",
+      "category": "education",
+      "record_count": 74,
+      "columns": [
+        "institution",
+        "type"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Third-level_education_in_the_Republic_of_Ireland",
+      "updated": "2026-12",
+      "size": 10282,
+      "files": {
+        "csv": {
+          "name": "en-ireland-higher-education-institutions_EN.csv",
+          "size": 4977
+        },
+        "xlsx": {
+          "name": "en-ireland-higher-education-institutions_EN.xlsx",
+          "size": 8885
         }
       }
     },
