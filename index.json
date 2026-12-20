@@ -1,12 +1,12 @@
 {
   "lang": "en",
-  "generated": "2026-12-20T02:22:25.523Z",
-  "total_datasets": 6134,
-  "total_records": 2732035,
+  "generated": "2026-12-20T02:22:33.160Z",
+  "total_datasets": 6135,
+  "total_records": 2732081,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 24
+      "dataset_count": 25
     },
     {
       "id": "business",
@@ -427,6 +427,33 @@
         "xlsx": {
           "name": "en-state-and-provincial-fairs_EN.xlsx",
           "size": 11067
+        }
+      }
+    },
+    {
+      "id": "en-turkey-breeds",
+      "name": "Turkey Breeds",
+      "category": "agriculture",
+      "record_count": 46,
+      "columns": [
+        "breed",
+        "year_admitted_apa",
+        "type",
+        "origin",
+        "color",
+        "comments"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_turkey_breeds",
+      "updated": "2026-12",
+      "size": 10327,
+      "files": {
+        "csv": {
+          "name": "en-turkey-breeds_EN.csv",
+          "size": 3044
+        },
+        "xlsx": {
+          "name": "en-turkey-breeds_EN.xlsx",
+          "size": 8896
         }
       }
     },
