@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-20T02:22:14.275Z",
-  "total_datasets": 6133,
-  "total_records": 2731316,
+  "generated": "2026-12-20T02:22:25.523Z",
+  "total_datasets": 6134,
+  "total_records": 2732035,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 25
+      "dataset_count": 26
     },
     {
       "id": "politics",
@@ -112142,6 +112142,29 @@
         "xlsx": {
           "name": "en-brit-award-british-album-of-the-year_EN.xlsx",
           "size": 15200
+        }
+      }
+    },
+    {
+      "id": "en-glossary-of-music-terminology",
+      "name": "Glossary of Music Terminology",
+      "category": "music",
+      "record_count": 719,
+      "columns": [
+        "term",
+        "definition"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Glossary_of_music_terminology",
+      "updated": "2026-12",
+      "size": 100745,
+      "files": {
+        "csv": {
+          "name": "en-glossary-of-music-terminology_EN.csv",
+          "size": 64959
+        },
+        "xlsx": {
+          "name": "en-glossary-of-music-terminology_EN.xlsx",
+          "size": 41026
         }
       }
     },
