@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-19T02:21:23.090Z",
-  "total_datasets": 6132,
-  "total_records": 2731214,
+  "generated": "2026-12-20T02:22:14.275Z",
+  "total_datasets": 6133,
+  "total_records": 2731316,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 23
+      "dataset_count": 24
     },
     {
       "id": "tourism",
@@ -157318,6 +157318,30 @@
         "xlsx": {
           "name": "en-kenya-public-holidays_EN.xlsx",
           "size": 7119
+        }
+      }
+    },
+    {
+      "id": "en-month-long-observances",
+      "name": "Month-long Observances",
+      "category": "time",
+      "record_count": 102,
+      "columns": [
+        "month",
+        "observance",
+        "countries_or_notes"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_month-long_observances",
+      "updated": "2026-12",
+      "size": 14516,
+      "files": {
+        "csv": {
+          "name": "en-month-long-observances_EN.csv",
+          "size": 5130
+        },
+        "xlsx": {
+          "name": "en-month-long-observances_EN.xlsx",
+          "size": 9495
         }
       }
     },
