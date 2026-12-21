@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-20T02:22:33.160Z",
-  "total_datasets": 6135,
-  "total_records": 2732081,
+  "generated": "2026-12-21T02:30:41.331Z",
+  "total_datasets": 6136,
+  "total_records": 2732146,
   "categories": [
     {
       "id": "agriculture",
@@ -106,7 +106,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 23
+      "dataset_count": 24
     }
   ],
   "datasets": [
@@ -170595,6 +170595,36 @@
         "xlsx": {
           "name": "en-penny-nail-sizes_EN.xlsx",
           "size": 7259
+        }
+      }
+    },
+    {
+      "id": "en-ring-size-conversion-chart",
+      "name": "Ring Size Conversion Chart (US, UK, ISO and International Sizes)",
+      "category": "units",
+      "record_count": 65,
+      "columns": [
+        "inside_diameter_in",
+        "inside_diameter_mm",
+        "inside_circumference_in",
+        "inside_circumference_mm_iso",
+        "us_canada",
+        "uk_ireland_australia",
+        "east_asia",
+        "india",
+        "italy_spain_netherlands_switzerland"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Ring_size",
+      "updated": "2026-12",
+      "size": 24363,
+      "files": {
+        "csv": {
+          "name": "en-ring-size-conversion-chart_EN.csv",
+          "size": 4301
+        },
+        "xlsx": {
+          "name": "en-ring-size-conversion-chart_EN.xlsx",
+          "size": 10757
         }
       }
     },
