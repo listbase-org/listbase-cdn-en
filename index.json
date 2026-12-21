@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-21T02:30:41.331Z",
-  "total_datasets": 6136,
-  "total_records": 2732146,
+  "generated": "2026-12-21T02:30:53.067Z",
+  "total_datasets": 6137,
+  "total_records": 2732175,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 24
+      "dataset_count": 25
     },
     {
       "id": "tourism",
@@ -157574,6 +157574,31 @@
         "xlsx": {
           "name": "en-uk-bank-holidays_EN.xlsx",
           "size": 8616
+        }
+      }
+    },
+    {
+      "id": "en-uk-county-days",
+      "name": "County Days in the United Kingdom",
+      "category": "time",
+      "record_count": 29,
+      "columns": [
+        "county_or_area",
+        "date",
+        "first_observed",
+        "origin"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_county_days_in_the_United_Kingdom",
+      "updated": "2026-12",
+      "size": 7662,
+      "files": {
+        "csv": {
+          "name": "en-uk-county-days_EN.csv",
+          "size": 3396
+        },
+        "xlsx": {
+          "name": "en-uk-county-days_EN.xlsx",
+          "size": 8878
         }
       }
     },
