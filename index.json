@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-21T02:30:53.067Z",
-  "total_datasets": 6137,
-  "total_records": 2732175,
+  "generated": "2026-12-21T02:31:07.037Z",
+  "total_datasets": 6138,
+  "total_records": 2733308,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 24
+      "dataset_count": 25
     },
     {
       "id": "sports",
@@ -145588,6 +145588,33 @@
         "xlsx": {
           "name": "en-canada-provinces-life-expectancy_EN.xlsx",
           "size": 7734
+        }
+      }
+    },
+    {
+      "id": "en-knights-of-the-garter",
+      "name": "Knights of the Garter",
+      "category": "society",
+      "record_count": 1133,
+      "columns": [
+        "reign",
+        "number",
+        "name",
+        "life",
+        "appointed",
+        "notes"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_Knights_of_the_Garter",
+      "updated": "2026-12",
+      "size": 241027,
+      "files": {
+        "csv": {
+          "name": "en-knights-of-the-garter_EN.csv",
+          "size": 113589
+        },
+        "xlsx": {
+          "name": "en-knights-of-the-garter_EN.xlsx",
+          "size": 64956
         }
       }
     },
