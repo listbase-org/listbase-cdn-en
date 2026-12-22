@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-21T02:31:07.037Z",
-  "total_datasets": 6138,
-  "total_records": 2733308,
+  "generated": "2026-12-22T02:16:01.079Z",
+  "total_datasets": 6139,
+  "total_records": 2733318,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 25
+      "dataset_count": 26
     },
     {
       "id": "tourism",
@@ -157372,6 +157372,28 @@
         "xlsx": {
           "name": "en-ireland-public-holidays_EN.xlsx",
           "size": 7694
+        }
+      }
+    },
+    {
+      "id": "en-jamaica-public-holidays",
+      "name": "Public holidays in Jamaica",
+      "category": "time",
+      "record_count": 10,
+      "columns": [
+        "holiday"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Jamaica",
+      "updated": "2026-12",
+      "size": 2276,
+      "files": {
+        "csv": {
+          "name": "en-jamaica-public-holidays_EN.csv",
+          "size": 785
+        },
+        "xlsx": {
+          "name": "en-jamaica-public-holidays_EN.xlsx",
+          "size": 7090
         }
       }
     },
