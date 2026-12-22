@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-22T02:16:01.079Z",
-  "total_datasets": 6139,
-  "total_records": 2733318,
+  "generated": "2026-12-22T02:16:07.477Z",
+  "total_datasets": 6140,
+  "total_records": 2733332,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 26
+      "dataset_count": 27
     },
     {
       "id": "tourism",
@@ -157417,6 +157417,30 @@
         "xlsx": {
           "name": "en-kenya-public-holidays_EN.xlsx",
           "size": 7119
+        }
+      }
+    },
+    {
+      "id": "en-malta-public-holidays",
+      "name": "National and public holidays in Malta",
+      "category": "time",
+      "record_count": 14,
+      "columns": [
+        "date",
+        "holiday",
+        "type"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Public_holidays_in_Malta",
+      "updated": "2026-12",
+      "size": 3261,
+      "files": {
+        "csv": {
+          "name": "en-malta-public-holidays_EN.csv",
+          "size": 1045
+        },
+        "xlsx": {
+          "name": "en-malta-public-holidays_EN.xlsx",
+          "size": 7356
         }
       }
     },
