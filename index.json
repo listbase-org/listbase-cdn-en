@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-22T02:16:07.477Z",
-  "total_datasets": 6140,
-  "total_records": 2733332,
+  "generated": "2026-12-22T02:16:12.668Z",
+  "total_datasets": 6141,
+  "total_records": 2733370,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 25
+      "dataset_count": 26
     },
     {
       "id": "math",
@@ -111148,6 +111148,33 @@
         "xlsx": {
           "name": "en-attorneys-general-of-australia_EN.xlsx",
           "size": 10337
+        }
+      }
+    },
+    {
+      "id": "en-australia-law-schools",
+      "name": "Law schools in Australia",
+      "category": "law",
+      "record_count": 38,
+      "columns": [
+        "university",
+        "law_school",
+        "state_territory",
+        "city",
+        "established",
+        "degrees"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_law_schools_in_Australia",
+      "updated": "2026-12",
+      "size": 11064,
+      "files": {
+        "csv": {
+          "name": "en-australia-law-schools_EN.csv",
+          "size": 4289
+        },
+        "xlsx": {
+          "name": "en-australia-law-schools_EN.xlsx",
+          "size": 8843
         }
       }
     },
