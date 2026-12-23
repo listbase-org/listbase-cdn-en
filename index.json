@@ -1,12 +1,12 @@
 {
   "lang": "en",
-  "generated": "2026-12-22T02:16:12.668Z",
-  "total_datasets": 6141,
-  "total_records": 2733370,
+  "generated": "2026-12-23T02:33:10.973Z",
+  "total_datasets": 6142,
+  "total_records": 2733408,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 25
+      "dataset_count": 26
     },
     {
       "id": "business",
@@ -161,6 +161,30 @@
         "xlsx": {
           "name": "en-australia-largest-pastoral-stations_EN.xlsx",
           "size": 11926
+        }
+      }
+    },
+    {
+      "id": "en-british-isles-horse-breeds",
+      "name": "Horse Breeds of the British Isles",
+      "category": "agriculture",
+      "record_count": 38,
+      "columns": [
+        "breed",
+        "type",
+        "rare"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4631,
+      "files": {
+        "csv": {
+          "name": "en-british-isles-horse-breeds_EN.csv",
+          "size": 1114
+        },
+        "xlsx": {
+          "name": "en-british-isles-horse-breeds_EN.xlsx",
+          "size": 7547
         }
       }
     },
