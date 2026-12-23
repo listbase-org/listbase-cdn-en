@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-23T02:33:10.973Z",
-  "total_datasets": 6142,
-  "total_records": 2733408,
+  "generated": "2026-12-23T02:33:23.933Z",
+  "total_datasets": 6143,
+  "total_records": 2733465,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 25
+      "dataset_count": 26
     },
     {
       "id": "sports",
@@ -145922,6 +145922,31 @@
         "xlsx": {
           "name": "en-us-states-incarceration-rate_EN.xlsx",
           "size": 9823
+        }
+      }
+    },
+    {
+      "id": "en-us-states-infant-mortality-rate",
+      "name": "U.S. States and Territories by Infant Mortality Rate",
+      "category": "society",
+      "record_count": 57,
+      "columns": [
+        "rank",
+        "state_or_territory",
+        "infant_mortality_per_1000_live_births",
+        "infant_deaths"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 10595,
+      "files": {
+        "csv": {
+          "name": "en-us-states-infant-mortality-rate_EN.csv",
+          "size": 1776
+        },
+        "xlsx": {
+          "name": "en-us-states-infant-mortality-rate_EN.xlsx",
+          "size": 8773
         }
       }
     },
