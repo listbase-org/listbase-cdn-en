@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-23T02:33:23.933Z",
-  "total_datasets": 6143,
-  "total_records": 2733465,
+  "generated": "2026-12-23T02:33:35.048Z",
+  "total_datasets": 6144,
+  "total_records": 2733527,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 25
+      "dataset_count": 26
     },
     {
       "id": "transport",
@@ -158359,6 +158359,32 @@
         "xlsx": {
           "name": "en-us-most-visited-museums_EN.xlsx",
           "size": 8589
+        }
+      }
+    },
+    {
+      "id": "en-us-national-heritage-areas",
+      "name": "National Heritage Areas of the United States",
+      "category": "tourism",
+      "record_count": 62,
+      "columns": [
+        "area",
+        "states",
+        "designation_date",
+        "local_coordinating_authority",
+        "notes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 16728,
+      "files": {
+        "csv": {
+          "name": "en-us-national-heritage-areas_EN.csv",
+          "size": 7434
+        },
+        "xlsx": {
+          "name": "en-us-national-heritage-areas_EN.xlsx",
+          "size": 10141
         }
       }
     },
