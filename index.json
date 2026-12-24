@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-23T02:33:35.048Z",
-  "total_datasets": 6144,
-  "total_records": 2733527,
+  "generated": "2026-12-24T02:39:35.278Z",
+  "total_datasets": 6145,
+  "total_records": 2733627,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "business",
-      "dataset_count": 1
+      "dataset_count": 2
     },
     {
       "id": "culture",
@@ -811,6 +811,31 @@
         "xlsx": {
           "name": "business-thailand-industrial-estates_EN.xlsx",
           "size": 12125
+        }
+      }
+    },
+    {
+      "id": "en-ftse-100-constituents",
+      "name": "FTSE 100 Index Constituents",
+      "category": "business",
+      "record_count": 100,
+      "columns": [
+        "company",
+        "ticker",
+        "isin",
+        "icb_sector"
+      ],
+      "source": "https://en.wikipedia.org/wiki/FTSE_100_Index",
+      "updated": "2026-12",
+      "size": 16236,
+      "files": {
+        "csv": {
+          "name": "en-ftse-100-constituents_EN.csv",
+          "size": 6407
+        },
+        "xlsx": {
+          "name": "en-ftse-100-constituents_EN.xlsx",
+          "size": 11154
         }
       }
     },
