@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-24T02:39:47.240Z",
-  "total_datasets": 6146,
-  "total_records": 2733759,
+  "generated": "2026-12-24T02:39:58.830Z",
+  "total_datasets": 6147,
+  "total_records": 2733921,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "math",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "music",
@@ -111809,6 +111809,30 @@
         "xlsx": {
           "name": "us-supreme-court-justices_EN.xlsx",
           "size": 17576
+        }
+      }
+    },
+    {
+      "id": "en-american-mathematicians",
+      "name": "List of American Mathematicians",
+      "category": "math",
+      "record_count": 162,
+      "columns": [
+        "name",
+        "years",
+        "notes"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_American_mathematicians",
+      "updated": "2026-12",
+      "size": 18633,
+      "files": {
+        "csv": {
+          "name": "en-american-mathematicians_EN.csv",
+          "size": 7671
+        },
+        "xlsx": {
+          "name": "en-american-mathematicians_EN.xlsx",
+          "size": 12702
         }
       }
     },
