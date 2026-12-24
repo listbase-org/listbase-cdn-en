@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-24T02:39:35.278Z",
-  "total_datasets": 6145,
-  "total_records": 2733627,
+  "generated": "2026-12-24T02:39:47.240Z",
+  "total_datasets": 6146,
+  "total_records": 2733759,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "business",
-      "dataset_count": 2
+      "dataset_count": 3
     },
     {
       "id": "culture",
@@ -836,6 +836,35 @@
         "xlsx": {
           "name": "en-ftse-100-constituents_EN.xlsx",
           "size": 11154
+        }
+      }
+    },
+    {
+      "id": "en-notable-companies-of-ireland",
+      "name": "Notable Companies of Ireland",
+      "category": "business",
+      "record_count": 132,
+      "columns": [
+        "name",
+        "industry",
+        "sector",
+        "headquarters",
+        "founded",
+        "notes",
+        "ownership",
+        "status"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_companies_of_Ireland",
+      "updated": "2026-12",
+      "size": 37016,
+      "files": {
+        "csv": {
+          "name": "en-notable-companies-of-ireland_EN.csv",
+          "size": 14373
+        },
+        "xlsx": {
+          "name": "en-notable-companies-of-ireland_EN.xlsx",
+          "size": 14803
         }
       }
     },
