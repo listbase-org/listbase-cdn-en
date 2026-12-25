@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-24T02:39:58.830Z",
-  "total_datasets": 6147,
-  "total_records": 2733921,
+  "generated": "2026-12-25T02:42:25.401Z",
+  "total_datasets": 6148,
+  "total_records": 2734710,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 26
+      "dataset_count": 27
     },
     {
       "id": "politics",
@@ -112272,6 +112272,30 @@
         "xlsx": {
           "name": "classic-rock-songs-radio-airplay_EN.xlsx",
           "size": 108919
+        }
+      }
+    },
+    {
+      "id": "en-american-composers",
+      "name": "List of American Composers",
+      "category": "music",
+      "record_count": 789,
+      "columns": [
+        "name",
+        "years",
+        "letter"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_American_composers",
+      "updated": "2026-12",
+      "size": 76034,
+      "files": {
+        "csv": {
+          "name": "en-american-composers_EN.csv",
+          "size": 27267
+        },
+        "xlsx": {
+          "name": "en-american-composers_EN.xlsx",
+          "size": 28361
         }
       }
     },
