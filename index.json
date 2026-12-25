@@ -1,12 +1,12 @@
 {
   "lang": "en",
-  "generated": "2026-12-25T02:42:37.126Z",
-  "total_datasets": 6149,
-  "total_records": 2734796,
+  "generated": "2026-12-25T02:42:47.802Z",
+  "total_datasets": 6150,
+  "total_records": 2734825,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 26
+      "dataset_count": 27
     },
     {
       "id": "business",
@@ -320,6 +320,28 @@
         "xlsx": {
           "name": "en-goat-breeds_EN.xlsx",
           "size": 12688
+        }
+      }
+    },
+    {
+      "id": "en-north-american-cattle-breeds",
+      "name": "List of North American Cattle Breeds",
+      "category": "agriculture",
+      "record_count": 29,
+      "columns": [
+        "name"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_North_American_cattle_breeds",
+      "updated": "2026-12",
+      "size": 2574,
+      "files": {
+        "csv": {
+          "name": "en-north-american-cattle-breeds_EN.csv",
+          "size": 441
+        },
+        "xlsx": {
+          "name": "en-north-american-cattle-breeds_EN.xlsx",
+          "size": 7125
         }
       }
     },
