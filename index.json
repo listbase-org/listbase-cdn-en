@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-25T02:42:25.401Z",
-  "total_datasets": 6148,
-  "total_records": 2734710,
+  "generated": "2026-12-25T02:42:37.126Z",
+  "total_datasets": 6149,
+  "total_records": 2734796,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 26
+      "dataset_count": 27
     },
     {
       "id": "entertainment",
@@ -9209,6 +9209,31 @@
         "xlsx": {
           "name": "en-us-hbcus_EN.xlsx",
           "size": 17972
+        }
+      }
+    },
+    {
+      "id": "en-us-land-grant-universities",
+      "name": "List of Land-Grant Universities in the United States",
+      "category": "education",
+      "record_count": 86,
+      "columns": [
+        "name",
+        "notes",
+        "state_or_territory",
+        "group"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_land-grant_universities",
+      "updated": "2026-12",
+      "size": 15889,
+      "files": {
+        "csv": {
+          "name": "en-us-land-grant-universities_EN.csv",
+          "size": 6627
+        },
+        "xlsx": {
+          "name": "en-us-land-grant-universities_EN.xlsx",
+          "size": 10093
         }
       }
     },
