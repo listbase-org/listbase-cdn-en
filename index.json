@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-28T02:36:30.702Z",
-  "total_datasets": 6152,
-  "total_records": 2735135,
+  "generated": "2026-12-28T02:36:42.443Z",
+  "total_datasets": 6153,
+  "total_records": 2735182,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 26
+      "dataset_count": 27
     },
     {
       "id": "language",
@@ -109734,6 +109734,29 @@
         "xlsx": {
           "name": "en-uk-world-heritage-sites_EN.xlsx",
           "size": 14725
+        }
+      }
+    },
+    {
+      "id": "en-us-disease-outbreaks",
+      "name": "Disease Outbreaks and Epidemics in the United States",
+      "category": "history",
+      "record_count": 47,
+      "columns": [
+        "outbreak",
+        "century"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 5946,
+      "files": {
+        "csv": {
+          "name": "en-us-disease-outbreaks_EN.csv",
+          "size": 2356
+        },
+        "xlsx": {
+          "name": "en-us-disease-outbreaks_EN.xlsx",
+          "size": 7986
         }
       }
     },
