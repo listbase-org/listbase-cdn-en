@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-28T02:36:17.107Z",
-  "total_datasets": 6151,
-  "total_records": 2735041,
+  "generated": "2026-12-28T02:36:30.702Z",
+  "total_datasets": 6152,
+  "total_records": 2735135,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 26
+      "dataset_count": 27
     },
     {
       "id": "math",
@@ -111692,6 +111692,36 @@
         "xlsx": {
           "name": "en-us-state-supreme-courts_EN.xlsx",
           "size": 9601
+        }
+      }
+    },
+    {
+      "id": "en-us-tax-court-former-judges",
+      "name": "Former Judges of the United States Tax Court",
+      "category": "law",
+      "record_count": 94,
+      "columns": [
+        "number",
+        "judge",
+        "state",
+        "born_died",
+        "active_service",
+        "chief_judge",
+        "senior_status",
+        "appointed_by",
+        "reason_for_termination"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 33369,
+      "files": {
+        "csv": {
+          "name": "en-us-tax-court-former-judges_EN.csv",
+          "size": 11857
+        },
+        "xlsx": {
+          "name": "en-us-tax-court-former-judges_EN.xlsx",
+          "size": 13429
         }
       }
     },
