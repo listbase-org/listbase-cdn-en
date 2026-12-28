@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-25T02:42:47.802Z",
-  "total_datasets": 6150,
-  "total_records": 2734825,
+  "generated": "2026-12-28T02:36:17.107Z",
+  "total_datasets": 6151,
+  "total_records": 2735041,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 26
+      "dataset_count": 27
     },
     {
       "id": "history",
@@ -108767,6 +108767,34 @@
         "xlsx": {
           "name": "en-singapore-hospitals_EN.xlsx",
           "size": 8191
+        }
+      }
+    },
+    {
+      "id": "en-us-medical-schools",
+      "name": "Medical Schools in the United States",
+      "category": "health",
+      "record_count": 216,
+      "columns": [
+        "state",
+        "city",
+        "school",
+        "established",
+        "type",
+        "additional_campuses",
+        "degree"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 57575,
+      "files": {
+        "csv": {
+          "name": "en-us-medical-schools_EN.csv",
+          "size": 24858
+        },
+        "xlsx": {
+          "name": "en-us-medical-schools_EN.xlsx",
+          "size": 18675
         }
       }
     },
