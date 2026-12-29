@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-29T02:37:25.282Z",
-  "total_datasets": 6155,
-  "total_records": 2735272,
+  "generated": "2026-12-29T02:37:40.426Z",
+  "total_datasets": 6156,
+  "total_records": 2735342,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 27
+      "dataset_count": 28
     },
     {
       "id": "politics",
@@ -112574,6 +112574,35 @@
         "xlsx": {
           "name": "en-polaris-music-prize-winners_EN.xlsx",
           "size": 7647
+        }
+      }
+    },
+    {
+      "id": "en-uk-best-selling-albums",
+      "name": "Best-selling albums in the United Kingdom",
+      "category": "music",
+      "record_count": 70,
+      "columns": [
+        "rank",
+        "album",
+        "artist",
+        "record_label",
+        "released",
+        "chart_peak",
+        "sales",
+        "platinum_certifications"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_best-selling_albums_in_the_United_Kingdom",
+      "updated": "2026-12",
+      "size": 20169,
+      "files": {
+        "csv": {
+          "name": "en-uk-best-selling-albums_EN.csv",
+          "size": 6079
+        },
+        "xlsx": {
+          "name": "en-uk-best-selling-albums_EN.xlsx",
+          "size": 11214
         }
       }
     },
