@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-29T02:37:10.962Z",
-  "total_datasets": 6154,
-  "total_records": 2735204,
+  "generated": "2026-12-29T02:37:25.282Z",
+  "total_datasets": 6155,
+  "total_records": 2735272,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 26
+      "dataset_count": 27
     },
     {
       "id": "transport",
@@ -158336,6 +158336,35 @@
         "xlsx": {
           "name": "en-australias-big-things_EN.xlsx",
           "size": 44011
+        }
+      }
+    },
+    {
+      "id": "en-canada-castles-and-large-residences",
+      "name": "Castles and castle-like buildings in Canada",
+      "category": "tourism",
+      "record_count": 68,
+      "columns": [
+        "name",
+        "original_type",
+        "architectural_style",
+        "year_completed",
+        "floor_area_m2",
+        "grounds_m2",
+        "city",
+        "province"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_castles_in_Canada",
+      "updated": "2026-12",
+      "size": 21198,
+      "files": {
+        "csv": {
+          "name": "en-canada-castles-and-large-residences_EN.csv",
+          "size": 6657
+        },
+        "xlsx": {
+          "name": "en-canada-castles-and-large-residences_EN.xlsx",
+          "size": 11197
         }
       }
     },
