@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-28T02:36:42.443Z",
-  "total_datasets": 6153,
-  "total_records": 2735182,
+  "generated": "2026-12-29T02:37:10.962Z",
+  "total_datasets": 6154,
+  "total_records": 2735204,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 26
+      "dataset_count": 27
     },
     {
       "id": "sports",
@@ -145751,6 +145751,29 @@
         "xlsx": {
           "name": "crime-index-by-country_EN.xlsx",
           "size": 10712
+        }
+      }
+    },
+    {
+      "id": "en-australia-residents-by-country-of-birth",
+      "name": "Australian residents by country of birth (2024)",
+      "category": "society",
+      "record_count": 22,
+      "columns": [
+        "place_of_birth",
+        "estimated_resident_population"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Immigration_to_Australia",
+      "updated": "2026-12",
+      "size": 3726,
+      "files": {
+        "csv": {
+          "name": "en-australia-residents-by-country-of-birth_EN.csv",
+          "size": 532
+        },
+        "xlsx": {
+          "name": "en-australia-residents-by-country-of-birth_EN.xlsx",
+          "size": 7262
         }
       }
     },
