@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-30T02:30:55.955Z",
-  "total_datasets": 6157,
-  "total_records": 2735389,
+  "generated": "2026-12-30T02:31:09.230Z",
+  "total_datasets": 6158,
+  "total_records": 2735406,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 27
+      "dataset_count": 28
     },
     {
       "id": "tourism",
@@ -157705,6 +157705,33 @@
         "xlsx": {
           "name": "en-india-public-holidays_EN.xlsx",
           "size": 17145
+        }
+      }
+    },
+    {
+      "id": "en-indigenous-australian-seasons",
+      "name": "Indigenous Australian Seasonal Calendars",
+      "category": "time",
+      "record_count": 17,
+      "columns": [
+        "tradition",
+        "season",
+        "period",
+        "weather",
+        "flora_and_fauna",
+        "seasonal_activities"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Indigenous_Australian_seasons",
+      "updated": "2026-12",
+      "size": 10638,
+      "files": {
+        "csv": {
+          "name": "en-indigenous-australian-seasons_EN.csv",
+          "size": 6476
+        },
+        "xlsx": {
+          "name": "en-indigenous-australian-seasons_EN.xlsx",
+          "size": 9901
         }
       }
     },
