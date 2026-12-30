@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-29T02:37:40.426Z",
-  "total_datasets": 6156,
-  "total_records": 2735342,
+  "generated": "2026-12-30T02:30:55.955Z",
+  "total_datasets": 6157,
+  "total_records": 2735389,
   "categories": [
     {
       "id": "agriculture",
@@ -106,7 +106,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 24
+      "dataset_count": 25
     }
   ],
   "datasets": [
@@ -171356,6 +171356,34 @@
         "xlsx": {
           "name": "en-us-drill-bit-sizes_EN.xlsx",
           "size": 11686
+        }
+      }
+    },
+    {
+      "id": "en-us-uk-knitting-needle-sizes",
+      "name": "US and UK Knitting and Crochet Needle Size Conversions",
+      "category": "units",
+      "record_count": 47,
+      "columns": [
+        "metric_size_mm",
+        "us_size",
+        "old_uk_size",
+        "japanese_size",
+        "old_us_standard",
+        "old_us_steel",
+        "old_continental"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Knitting_needle",
+      "updated": "2026-12",
+      "size": 11613,
+      "files": {
+        "csv": {
+          "name": "en-us-uk-knitting-needle-sizes_EN.csv",
+          "size": 1480
+        },
+        "xlsx": {
+          "name": "en-us-uk-knitting-needle-sizes_EN.xlsx",
+          "size": 8427
         }
       }
     },
