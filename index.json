@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-31T02:30:10.608Z",
-  "total_datasets": 6160,
-  "total_records": 2735474,
+  "generated": "2026-12-31T02:30:25.501Z",
+  "total_datasets": 6161,
+  "total_records": 2737475,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 27
+      "dataset_count": 28
     },
     {
       "id": "math",
@@ -111402,6 +111402,30 @@
         "xlsx": {
           "name": "en-australia-law-schools_EN.xlsx",
           "size": 8843
+        }
+      }
+    },
+    {
+      "id": "en-australia-principal-federal-acts",
+      "name": "Principal Acts of the Parliament of Australia",
+      "category": "law",
+      "record_count": 2001,
+      "columns": [
+        "title",
+        "year_passed",
+        "currently_in_force"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_acts_of_the_Parliament_of_Australia",
+      "updated": "2026-12",
+      "size": 306304,
+      "files": {
+        "csv": {
+          "name": "en-australia-principal-federal-acts_EN.csv",
+          "size": 146657
+        },
+        "xlsx": {
+          "name": "en-australia-principal-federal-acts_EN.xlsx",
+          "size": 66162
         }
       }
     },
