@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-31T02:30:25.501Z",
-  "total_datasets": 6161,
-  "total_records": 2737475,
+  "generated": "2026-12-31T02:30:39.805Z",
+  "total_datasets": 6162,
+  "total_records": 2737728,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 27
+      "dataset_count": 28
     },
     {
       "id": "transport",
@@ -158848,6 +158848,30 @@
         "xlsx": {
           "name": "en-us-ski-areas-and-resorts_EN.xlsx",
           "size": 19583
+        }
+      }
+    },
+    {
+      "id": "en-us-tallest-lighthouses",
+      "name": "Tallest Lighthouses in the United States",
+      "category": "tourism",
+      "record_count": 253,
+      "columns": [
+        "name",
+        "height",
+        "state"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_tallest_lighthouses_in_the_United_States",
+      "updated": "2026-12",
+      "size": 29739,
+      "files": {
+        "csv": {
+          "name": "en-us-tallest-lighthouses_EN.csv",
+          "size": 13054
+        },
+        "xlsx": {
+          "name": "en-us-tallest-lighthouses_EN.xlsx",
+          "size": 13434
         }
       }
     },
