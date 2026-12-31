@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-30T02:31:22.612Z",
-  "total_datasets": 6159,
-  "total_records": 2735427,
+  "generated": "2026-12-31T02:30:10.608Z",
+  "total_datasets": 6160,
+  "total_records": 2735474,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 27
+      "dataset_count": 28
     },
     {
       "id": "entertainment",
@@ -9335,6 +9335,34 @@
         "xlsx": {
           "name": "en-us-states-educational-attainment_EN.xlsx",
           "size": 10226
+        }
+      }
+    },
+    {
+      "id": "en-us-technological-universities",
+      "name": "Technological Universities in the United States",
+      "category": "education",
+      "record_count": 47,
+      "columns": [
+        "school",
+        "location",
+        "founded",
+        "type",
+        "enrollment",
+        "endowment_million_usd",
+        "carnegie_classification"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_United_States_technological_universities",
+      "updated": "2026-12",
+      "size": 16990,
+      "files": {
+        "csv": {
+          "name": "en-us-technological-universities_EN.csv",
+          "size": 7133
+        },
+        "xlsx": {
+          "name": "en-us-technological-universities_EN.xlsx",
+          "size": 10144
         }
       }
     },
