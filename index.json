@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2027-01-01T02:27:44.244Z",
-  "total_datasets": 6163,
-  "total_records": 2737743,
+  "generated": "2027-01-01T02:27:56.759Z",
+  "total_datasets": 6164,
+  "total_records": 2737871,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 27
+      "dataset_count": 28
     },
     {
       "id": "sports",
@@ -146072,6 +146072,34 @@
         "xlsx": {
           "name": "en-uk-regions-hdi_EN.xlsx",
           "size": 6991
+        }
+      }
+    },
+    {
+      "id": "en-uk-trade-unions",
+      "name": "Trade Unions in the United Kingdom",
+      "category": "society",
+      "record_count": 128,
+      "columns": [
+        "name",
+        "year_established",
+        "independence_certification",
+        "members",
+        "key_sectors",
+        "national_affiliation",
+        "international_affiliation"
+      ],
+      "source": "https://en.wikipedia.org/wiki/List_of_trade_unions_in_the_United_Kingdom",
+      "updated": "2027-01",
+      "size": 42179,
+      "files": {
+        "csv": {
+          "name": "en-uk-trade-unions_EN.csv",
+          "size": 14951
+        },
+        "xlsx": {
+          "name": "en-uk-trade-unions_EN.xlsx",
+          "size": 14483
         }
       }
     },
