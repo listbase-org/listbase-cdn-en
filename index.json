@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2027-01-01T02:27:56.759Z",
-  "total_datasets": 6164,
-  "total_records": 2737871,
+  "generated": "2027-01-01T02:28:07.928Z",
+  "total_datasets": 6165,
+  "total_records": 2737931,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 28
+      "dataset_count": 29
     },
     {
       "id": "politics",
@@ -112550,6 +112550,34 @@
         "xlsx": {
           "name": "en-brit-award-british-album-of-the-year_EN.xlsx",
           "size": 15200
+        }
+      }
+    },
+    {
+      "id": "en-country-music-association-awards",
+      "name": "Country Music Association Awards – Major Award Winners",
+      "category": "music",
+      "record_count": 60,
+      "columns": [
+        "year",
+        "entertainer_of_the_year",
+        "male_vocalist_of_the_year",
+        "female_vocalist_of_the_year",
+        "album_of_the_year",
+        "song_of_the_year",
+        "new_artist_of_the_year"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Country_Music_Association_Awards",
+      "updated": "2027-01",
+      "size": 24300,
+      "files": {
+        "csv": {
+          "name": "en-country-music-association-awards_EN.csv",
+          "size": 8910
+        },
+        "xlsx": {
+          "name": "en-country-music-association-awards_EN.xlsx",
+          "size": 11952
         }
       }
     },
