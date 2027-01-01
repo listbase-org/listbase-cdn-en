@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2026-12-31T02:30:39.805Z",
-  "total_datasets": 6162,
-  "total_records": 2737728,
+  "generated": "2027-01-01T02:27:44.244Z",
+  "total_datasets": 6163,
+  "total_records": 2737743,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 28
+      "dataset_count": 29
     },
     {
       "id": "law",
@@ -110605,6 +110605,31 @@
         "xlsx": {
           "name": "countries-languages_EN.xlsx",
           "size": 14342
+        }
+      }
+    },
+    {
+      "id": "en-hiberno-english-words-irish-origin",
+      "name": "Hiberno-English Words and Phrases Derived from Irish",
+      "category": "language",
+      "record_count": 15,
+      "columns": [
+        "word_or_phrase",
+        "part_of_speech",
+        "original_irish",
+        "meaning"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Hiberno-English",
+      "updated": "2027-01",
+      "size": 4641,
+      "files": {
+        "csv": {
+          "name": "en-hiberno-english-words-irish-origin_EN.csv",
+          "size": 1442
+        },
+        "xlsx": {
+          "name": "en-hiberno-english-words-irish-origin_EN.xlsx",
+          "size": 7847
         }
       }
     },
