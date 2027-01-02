@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2027-01-02T02:22:55.484Z",
-  "total_datasets": 6167,
-  "total_records": 2737948,
+  "generated": "2027-01-02T02:23:06.415Z",
+  "total_datasets": 6168,
+  "total_records": 2737959,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 27
+      "dataset_count": 28
     },
     {
       "id": "language",
@@ -109540,6 +109540,33 @@
         "xlsx": {
           "name": "en-australian-victoria-cross-recipients_EN.xlsx",
           "size": 12769
+        }
+      }
+    },
+    {
+      "id": "en-canada-numbered-treaties",
+      "name": "Numbered Treaties between Canada and First Nations",
+      "category": "history",
+      "record_count": 11,
+      "columns": [
+        "treaty",
+        "signed",
+        "location",
+        "signers",
+        "affected_peoples",
+        "summary"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Numbered_Treaties",
+      "updated": "2027-01",
+      "size": 12114,
+      "files": {
+        "csv": {
+          "name": "en-canada-numbered-treaties_EN.csv",
+          "size": 8970
+        },
+        "xlsx": {
+          "name": "en-canada-numbered-treaties_EN.xlsx",
+          "size": 9029
         }
       }
     },
