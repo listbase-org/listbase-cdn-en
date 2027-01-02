@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2027-01-02T02:22:44.110Z",
-  "total_datasets": 6166,
-  "total_records": 2737939,
+  "generated": "2027-01-02T02:22:55.484Z",
+  "total_datasets": 6167,
+  "total_records": 2737948,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 27
+      "dataset_count": 28
     },
     {
       "id": "history",
@@ -108846,6 +108846,30 @@
         "xlsx": {
           "name": "en-us-medical-schools_EN.xlsx",
           "size": 18675
+        }
+      }
+    },
+    {
+      "id": "en-us-uninsured-population-2010-2022",
+      "name": "Uninsured Population in the United States (2010–2022)",
+      "category": "health",
+      "record_count": 9,
+      "columns": [
+        "year",
+        "uninsured_millions",
+        "uninsured_percent"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Health_insurance_coverage_in_the_United_States",
+      "updated": "2027-01",
+      "size": 2646,
+      "files": {
+        "csv": {
+          "name": "en-us-uninsured-population-2010-2022_EN.csv",
+          "size": 258
+        },
+        "xlsx": {
+          "name": "en-us-uninsured-population-2010-2022_EN.xlsx",
+          "size": 6970
         }
       }
     },
