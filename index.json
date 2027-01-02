@@ -1,8 +1,8 @@
 {
   "lang": "en",
-  "generated": "2027-01-01T02:28:07.928Z",
-  "total_datasets": 6165,
-  "total_records": 2737931,
+  "generated": "2027-01-02T02:22:44.110Z",
+  "total_datasets": 6166,
+  "total_records": 2737939,
   "categories": [
     {
       "id": "agriculture",
@@ -106,7 +106,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 25
+      "dataset_count": 26
     }
   ],
   "datasets": [
@@ -171063,6 +171063,36 @@
         "xlsx": {
           "name": "en-apothecaries-units_EN.xlsx",
           "size": 7578
+        }
+      }
+    },
+    {
+      "id": "en-australia-beer-glass-sizes",
+      "name": "Australian Beer Glass Sizes and Names by City",
+      "category": "units",
+      "record_count": 8,
+      "columns": [
+        "capacity",
+        "sydney",
+        "canberra",
+        "darwin",
+        "brisbane",
+        "adelaide",
+        "hobart",
+        "melbourne",
+        "perth"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Beer_glassware",
+      "updated": "2027-01",
+      "size": 4115,
+      "files": {
+        "csv": {
+          "name": "en-australia-beer-glass-sizes_EN.csv",
+          "size": 814
+        },
+        "xlsx": {
+          "name": "en-australia-beer-glass-sizes_EN.xlsx",
+          "size": 7265
         }
       }
     },
